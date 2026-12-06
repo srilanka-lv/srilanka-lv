@@ -45,7 +45,6 @@ export async function buildPageMetadata(
               url: urlForImage(ogImage)
                 .width(1200)
                 .height(630)
-                // biome-ignore lint/suspicious/noFocusedTests: This isn't a test - it's the Sanity image URL.
                 .fit('crop')
                 .auto('format')
                 .quality(100)

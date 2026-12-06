@@ -52,7 +52,6 @@ export default async function OpengraphImage({ params }: RouteProps) {
     const coverImageUrl = urlForImage(post.coverImage)
       .width(1200)
       .height(630)
-      // biome-ignore lint/suspicious/noFocusedTests: This isn't a test - it's the Sanity image URL.
       .fit('crop')
       .auto('format')
       .quality(100)

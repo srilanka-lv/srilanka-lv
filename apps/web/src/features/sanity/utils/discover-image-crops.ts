@@ -21,7 +21,6 @@ export function discoverImageCrops(image: { asset?: unknown } | null | undefined
     urlForImage(image as SanityImageSource)
       .width(width)
       .height(height)
-      // biome-ignore lint/suspicious/noFocusedTests: This isn't a test - it's the Sanity image URL.
       .fit('crop')
       .auto('format')
       .url(),
