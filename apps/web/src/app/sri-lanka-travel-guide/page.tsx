@@ -54,7 +54,8 @@ const href = {
   transport: `/${PAGES.LV.INFO_TRANSPORT}`,
   whatToDo: `/${PAGES.LV.INFO_WHAT_TO_DO}`,
   howLong: `/${PAGES.LV.INFO_HOW_LONG_TO_GO}`,
-  girlsTrip: `/${PAGES.LV.PRODUCTS}/${PAGES.LV.PRODUCTS_GIRLS_TRIP}`,
+  // The girls trip address redirects to this guide, so the links point here.
+  girlsTrip: PATH,
   post: (slug: string) => `/${PAGES.LV.BLOGS}/${slug}`,
 };
 

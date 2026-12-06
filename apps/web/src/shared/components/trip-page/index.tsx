@@ -46,7 +46,7 @@ export const ProductPageTrip: FunctionComponent<ProductPageTripProps> = ({ phase
         <Breadcrumbs
           items={buildItems(productsHref, {
             name: '10 dienu ceļojums Šrilankā (tikai meitenēm)',
-            href: `${productsHref}/${PAGES.LV.PRODUCTS_GIRLS_TRIP}`,
+            href: `/${PAGES.LV.GUIDE_TRIP}`,
           })}
         />
         <Heading as="h1" variant="h1" className={tripPageTitleStyle}>
