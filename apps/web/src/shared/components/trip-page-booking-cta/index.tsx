@@ -137,9 +137,8 @@ export const TripPageRefundPromise: FunctionComponent = () => (
 
 /**
  * The two next steps on the trip page: reserve a place (the 400 € deposit in
- * the partner store), or the softer "ask a question", which opens the Ask
- * Grieta drawer with the girls trip preselected. After the booking deadline
- * only the question stays.
+ * the partner store), or the softer "ask a question" (TripPageAskButton).
+ * After the booking deadline only the question stays.
  */
 export const TripPageBookingCta: FunctionComponent<TripPageBookingCtaProps> = ({
   placement,

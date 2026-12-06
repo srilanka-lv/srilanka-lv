@@ -24,9 +24,10 @@ import { footerColumnsStyle, footerSeamlessStyle, footerStyle } from './styles.c
  * below a hairline: her story with signature, guide links, newsletter plus socials.
  * FORM: crafted footer extension of the incumbent world; local extension, no seed.
  */
-// The products index already lists every product in full, so the footer there
-// drops the "Mani produkti" cards and the full-bleed hairline band. Both EN
-// (SSR) and LV (client) pathnames are covered for the rewrite duality.
+// The products index is itself the product listing (what it offers is set in
+// products-page/listed-products.ts), so the footer there drops the "Mani
+// produkti" cards and the full-bleed hairline band. Both EN (SSR) and LV
+// (client) pathnames are covered for the rewrite duality.
 //
 // The girls trip page drops them too: it ends on its own call to action, and
 // the cards would only list the same trip again.
