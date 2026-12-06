@@ -44,10 +44,8 @@ const nextConfig: NextConfig = {
         source: `/${PAGES.LV.PRODUCTS}`,
         destination: `/${PAGES.EN.PRODUCTS}`,
       },
-      {
-        source: `/${PAGES.LV.PRODUCTS}/${PAGES.LV.PRODUCTS_GIRLS_TRIP}`,
-        destination: `/${PAGES.EN.PRODUCTS}/${PAGES.EN.PRODUCTS_GIRLS_TRIP}`,
-      },
+      // No rewrite for the girls trip address: it redirects to the pillar guide
+      // (see redirects below), so its route is not served publicly.
       {
         source: `/${PAGES.LV.ABOUT_ME}`,
         destination: `/${PAGES.EN.ABOUT_ME}`,
@@ -105,21 +103,23 @@ const nextConfig: NextConfig = {
         destination: `/${PAGES.LV.PRODUCTS}`,
         permanent: true,
       },
-      {
-        source: `/${PAGES.EN.PRODUCTS_GIRLS_TRIP}`,
-        destination: `/${PAGES.LV.PRODUCTS}/${PAGES.LV.PRODUCTS_GIRLS_TRIP}`,
+      // The girls trip page now lives on as part of the pillar guide "Ceļojums
+      // uz Šrilanku". Its public address and both internal ones go straight to
+      // the guide in one hop. Permanent: Google should transfer the history.
+      ...[
+        `/${PAGES.LV.PRODUCTS}/${PAGES.LV.PRODUCTS_GIRLS_TRIP}`,
+        `/${PAGES.EN.PRODUCTS_GIRLS_TRIP}`,
+        `/${PAGES.EN.PRODUCTS}/${PAGES.EN.PRODUCTS_GIRLS_TRIP}`,
+      ].map((source) => ({
+        source,
+        destination: `/${PAGES.LV.GUIDE_TRIP}`,
         permanent: true,
-      },
-      {
-        source: `/${PAGES.EN.PRODUCTS}/${PAGES.EN.PRODUCTS_GIRLS_TRIP}`,
-        destination: `/${PAGES.LV.PRODUCTS}/${PAGES.LV.PRODUCTS_GIRLS_TRIP}`,
-        permanent: true,
-      },
+      })),
       // Short campaign URL for Instagram ads and bio links. Temporary (307)
       // so it can point at whichever campaign is running.
       {
         source: '/celojums',
-        destination: `/${PAGES.LV.PRODUCTS}/${PAGES.LV.PRODUCTS_GIRLS_TRIP}`,
+        destination: `/${PAGES.LV.GUIDE_TRIP}`,
         permanent: false,
       },
       // Per-audience short links for the Meta DM ad greetings. Meta caps the
@@ -131,11 +131,12 @@ const nextConfig: NextConfig = {
         { path: 'dm-d', content: 'cold-diaspora' },
       ].map(({ path, content }) => ({
         source: `/celojums/${path}`,
-        destination: `/${PAGES.LV.PRODUCTS}/${PAGES.LV.PRODUCTS_GIRLS_TRIP}?utm_source=ig&utm_medium=dm-ad&utm_campaign=girls-trip-jan27&utm_content=${content}`,
+        destination: `/${PAGES.LV.GUIDE_TRIP}?utm_source=ig&utm_medium=dm-ad&utm_campaign=girls-trip-jan27&utm_content=${content}`,
         permanent: false,
       })),
       // The consultation and holiday-plan pages are retired but still indexed
-      // by Google, so every historical URL lands on the girls trip page.
+      // by Google, so every historical URL lands on the pillar guide, where the
+      // girls trip address itself redirects.
       // Temporary (307) so the URLs can come back if those pages ship later.
       ...[
         {
@@ -149,7 +150,7 @@ const nextConfig: NextConfig = {
       ].flatMap(({ en, lv }) =>
         [`/${en}`, `/${PAGES.EN.PRODUCTS}/${en}`, `/${PAGES.LV.PRODUCTS}/${lv}`].map((source) => ({
           source,
-          destination: `/${PAGES.LV.PRODUCTS}/${PAGES.LV.PRODUCTS_GIRLS_TRIP}`,
+          destination: `/${PAGES.LV.GUIDE_TRIP}`,
           permanent: false,
         })),
       ),

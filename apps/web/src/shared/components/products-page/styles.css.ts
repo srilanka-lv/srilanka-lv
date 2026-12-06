@@ -21,23 +21,19 @@ export const productStyle = style({
 
   // Each product keeps its identity hue in both themes: the light pastels
   // below, and dark panels at elevation-ladder lightness with the same hue.
+  // The consultation is green and the travel plan blue; the pink that led the
+  // list belonged to the girls trip and left the page with it.
   selectors: {
     '&:nth-of-type(1)': {
-      backgroundColor: `#faf4f5`,
-    },
-    '&:nth-of-type(2)': {
       backgroundColor: '#f4f9f4',
     },
-    '&:nth-of-type(3)': {
+    '&:nth-of-type(2)': {
       backgroundColor: '#f0f3f7',
     },
     [`${darkThemeSelector} &:nth-of-type(1)`]: {
-      backgroundColor: 'oklch(21% 0.012 5.6)',
-    },
-    [`${darkThemeSelector} &:nth-of-type(2)`]: {
       backgroundColor: 'oklch(21% 0.012 145.5)',
     },
-    [`${darkThemeSelector} &:nth-of-type(3)`]: {
+    [`${darkThemeSelector} &:nth-of-type(2)`]: {
       backgroundColor: 'oklch(21% 0.012 255.5)',
     },
   },

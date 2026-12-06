@@ -28,7 +28,6 @@ export function ImageGallery({ value }: ImageGalleryProps) {
           return null;
         }
 
-        // biome-ignore lint/suspicious/noFocusedTests: This isn't a test - it's the Sanity image URL.
         const url = urlForImage(image).width(800).quality(80).fit('max').auto('format').url();
 
         return (

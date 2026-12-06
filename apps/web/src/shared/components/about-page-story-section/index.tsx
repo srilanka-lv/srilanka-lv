@@ -111,10 +111,8 @@ export const AboutPageStorySection: FunctionComponent = () => (
       >
         personalizētus ceļojumu plānus
       </AskGrietaCta>
-      , organizēju{' '}
-      <Link href={`/${PAGES.LV.PRODUCTS}/${PAGES.LV.PRODUCTS_GIRLS_TRIP}`}>grupu braucienus</Link>{' '}
-      un sniedzu reālu atbalstu uz vietas, lai ikviens varētu izbaudīt šo salu ar pārliecību un
-      mieru.
+      , organizēju <Link href={`/${PAGES.LV.GUIDE_TRIP}`}>grupu braucienus</Link> un sniedzu reālu
+      atbalstu uz vietas, lai ikviens varētu izbaudīt šo salu ar pārliecību un mieru.
     </p>
     <h2 className={storyTurnLineStyle}>Es neesmu tikai ceļojumu plānotāja.</h2>
     <p className={storyParagraphStyle}>

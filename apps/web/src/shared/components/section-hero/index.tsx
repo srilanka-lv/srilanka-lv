@@ -63,10 +63,7 @@ export const SectionHero: FunctionComponent<SectionHeroProps> = ({ className, ..
       <h2 className={sectionHeroSubtitleStyle}>
         No personalizēta plāna līdz kopīgiem piedzīvojumiem viss vienuviet latviešiem.
       </h2>
-      <a
-        className={sectionHeroButtonStyle}
-        href={`/${PAGES.LV.PRODUCTS}/${PAGES.LV.PRODUCTS_GIRLS_TRIP}`}
-      >
+      <a className={sectionHeroButtonStyle} href={`/${PAGES.LV.GUIDE_TRIP}`}>
         Brauc uz Šrilanku ar mani
       </a>
       <picture>

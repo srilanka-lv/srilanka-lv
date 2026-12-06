@@ -3,7 +3,7 @@
 import { Field } from '@ark-ui/react/field';
 import { RadioGroup } from '@ark-ui/react/radio-group';
 import { standardSchemaResolver } from '@hookform/resolvers/standard-schema';
-import { CircleAlert, type LucideIcon, Map as MapIcon, PhoneCall, Send, Users } from 'lucide-react';
+import { CircleAlert, type LucideIcon, Map as MapIcon, PhoneCall, Send } from 'lucide-react';
 import { type ChangeEvent, type FunctionComponent, useEffect, useRef } from 'react';
 import { Controller, type UseFormReturn, useForm, useWatch } from 'react-hook-form';
 
@@ -45,7 +45,6 @@ import {
 
 // One stroke family with the rest of the drawer (lucide), not emoji.
 const PRODUCT_ICONS: Record<AskGrietaProductId, LucideIcon> = {
-  'girls-trip': Users,
   consultation: PhoneCall,
   'travel-plan': MapIcon,
 };

@@ -47,7 +47,6 @@ export function imageObjectFor({
   const contentUrl = urlForImage(image as SanityImageSource)
     .width(width)
     .quality(100)
-    // biome-ignore lint/suspicious/noFocusedTests: This isn't a test - it's the Sanity image URL.
     .fit('max')
     .auto('format')
     .url();
