@@ -9,7 +9,7 @@ import { Breadcrumbs } from '@/shared/components/breadcrumbs';
 import { buildSectionItems } from '@/shared/components/breadcrumbs/build-items';
 import { buttonStyles } from '@/shared/components/button/styles.css';
 
-import { products } from './index.data';
+import { listedProducts } from './listed-products';
 import {
   productDescriptionStyle,
   productImageWrapperStyle,
@@ -26,7 +26,7 @@ export const ProductsPage: FunctionComponent = () => {
   return (
     <>
       <Breadcrumbs items={buildSectionItems(href)} />
-      {products.map((product, index) => {
+      {listedProducts.map((product, index) => {
         const { subTitle, title, description, href: productHref, thumbnailSrc } = product;
         const Component = index === 0 ? 'h1' : index === 1 ? 'h2' : 'h3';
 
