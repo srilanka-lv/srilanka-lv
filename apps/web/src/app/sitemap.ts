@@ -25,10 +25,6 @@ const staticPages: StaticPage[] = [
   toStaticPage(PAGES.LV.GUIDE_TRIP, undefined, 0.9),
   toStaticPage(PAGES.LV.BLOGS),
   toStaticPage(PAGES.LV.PRODUCTS),
-  toStaticPage(
-    PAGES.LV.PRODUCTS_GIRLS_TRIP,
-    `/${PAGES.LV.PRODUCTS}/${PAGES.LV.PRODUCTS_GIRLS_TRIP}`,
-  ),
   toStaticPage(PAGES.LV.FLIGHT_TICKETS),
   toStaticPage(PAGES.LV.ABOUT_ME),
   toStaticPage(PAGES.LV.INFO_WHAT_TO_DO),
@@ -66,7 +62,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   });
 
   const blogEntries: MetadataRoute.Sitemap = posts
-    .filter((post) => post.slug)
+    // The post "Ceļojums uz Šrilanku" still exists in Sanity, but its address
+    // redirects to the pillar guide, which is already listed above.
+    .filter((post) => post.slug && post.slug !== PAGES.LV.GUIDE_TRIP)
     .map((post) => ({
       url: `${siteUrl}/${PAGES.LV.BLOGS}/${post.slug}`,
       lastModified: new Date(post._updatedAt),

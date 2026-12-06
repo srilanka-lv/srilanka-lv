@@ -27,17 +27,17 @@
     "web:check-placeholders": "bun --elide-lines=0 --filter @srilanka/web check:placeholders"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.5.14",
-    "@commitlint/cli": "^21.2.3",
-    "@commitlint/config-conventional": "^21.2.3",
-    "@types/bun": "^1.4.2",
+    "@biomejs/biome": "2.6.10",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@types/bun": "^1.4.5",
     "husky": "^9.1.7",
-    "lint-staged": "^17.5.1",
+    "lint-staged": "^17.6.3",
     "typescript": "^7.0.2"
   },
   "dependencies": {
-    "@sanity/vision": "^6.15.0",
-    "next-sanity": "^13.3.4",
-    "sanity": "^6.15.0"
+    "@sanity/vision": "^6.27.0",
+    "next-sanity": "^13.5.2",
+    "sanity": "^6.27.0"
   }
 }

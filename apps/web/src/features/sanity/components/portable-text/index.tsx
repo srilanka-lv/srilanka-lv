@@ -100,7 +100,6 @@ const components: PortableTextComponents = {
         return null;
       }
 
-      // biome-ignore lint/suspicious/noFocusedTests: This isn't a test - it's the Sanity image URL.
       const url = urlForImage(value).width(1920).quality(80).fit('max').auto('format').url();
 
       return (

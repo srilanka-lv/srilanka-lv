@@ -31,7 +31,8 @@ export const products: Product[] = [
     description:
       'Ceļojums pa Šrilanku kopā ar mani, mazā grupā: 7 meitenes un es kā Tava latviešu gide. Aktīvs, iedvesmojošs un pilnībā noorganizēts ceļojums, kuru Tu vari vienkārši baudīt. Bet pats svarīgākais, šis ceļojums nebūs tikai par Šrilanku. Tas būs par piedzīvojumiem, smiekliem, emocijām un jaunām draudzenēm. Šis ir Tavs brīdis piedzīvot, izkāpt no savas komforta zonas un varbūt pat atklāt ko jaunu par sevi.',
     slug: PAGES.LV.PRODUCTS_GIRLS_TRIP,
-    href: `/${PAGES.LV.PRODUCTS}/${PAGES.LV.PRODUCTS_GIRLS_TRIP}`,
+    // The trip's own address redirects to the pillar guide, so link there.
+    href: `/${PAGES.LV.GUIDE_TRIP}`,
     thumbnailSrc: '/images/srilanka-lv_product_thumb-1.webp',
     ogImage: {
       url: '/images/srilanka-lv_og-image_meitenu-celojums_v2.jpg',

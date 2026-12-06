@@ -28,6 +28,7 @@ export function createContext<T>(options: CreateContextOptions<T> = {}) {
 
   Context.displayName = name;
 
+  // biome-ignore lint/correctness/noComponentHookFactories: createContext runs once per context at module level, so the hook keeps one identity
   function useContext() {
     const context = ReactUse(Context);
 

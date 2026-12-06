@@ -1,5 +1,5 @@
 /**
- * Validates JSON-LD, llms.txt, and sitemap health against a running server.
+ * Validates JSON-LD, redirects, llms.txt, and sitemap health against a running server.
  *
  * `bun scripts/validate-seo.ts` (BASE_URL env overrides http://localhost:3000)
  */
@@ -75,90 +75,28 @@ async function validatePage(path: string, checks: [string, string[]][]) {
   }
 }
 
-const metaContent = (html: string, attribute: 'name' | 'property', key: string) =>
-  html.match(new RegExp(`<meta ${attribute}="${key}" content="([^"]*)"`))?.[1];
-
-const decode = (value: string) =>
-  value
-    .replace(/&amp;/g, '&')
-    .replace(/&quot;/g, '"')
-    .replace(/&#x27;|&#39;/g, "'");
-
 /**
- * The girls trip page against Google's rich result requirements, checked
- * offline: FAQPage questions with answers, a complete VideoObject, a usable
- * Offer, search-sized title and description, and no unfilled TODO_GRIETA
- * placeholder anywhere a search engine reads.
+ * A retired address must answer with one redirect of the expected type that
+ * goes straight to its final page, never through a second redirect.
  */
-async function validateGirlsTrip(path: string) {
-  const html = await fetchHtml(path);
-  const nodes = extractLdNodes(html, path);
+async function validateRedirect(path: string, expectedStatus: 307 | 308, expectedPath: string) {
+  const response = await fetch(`${BASE}${path}`, { redirect: 'manual' });
+  const location = response.headers.get('location') ?? '';
+  const target = location ? new URL(location, BASE) : null;
+  const targetPath = target ? `${target.pathname}${target.search}` : '';
 
-  const trip = nodes.find((node) => node['@type'] === 'TouristTrip') as LdNode | undefined;
-  const offer = trip?.offers as LdNode | undefined;
-  const offerMissing = ['price', 'priceCurrency', 'availability', 'url', 'validThrough'].filter(
-    (field) => !offer?.[field],
-  );
-  if (!offer || offerMissing.length > 0) {
-    fail(path, `Offer missing fields: ${offerMissing.join(', ') || 'offers'}`);
-  } else {
-    ok(`${path}: Offer ${offer.price} ${offer.priceCurrency}, ${offer.availability}`);
+  if (response.status !== expectedStatus || targetPath !== expectedPath) {
+    fail(path, `expected ${expectedStatus} to ${expectedPath}, got ${response.status} ${location}`);
+    return;
   }
 
-  const video = trip?.video as LdNode | undefined;
-  const videoMissing = ['name', 'description', 'thumbnailUrl', 'uploadDate'].filter(
-    (field) => !video?.[field],
-  );
-  if (!video?.contentUrl && !video?.embedUrl) {
-    videoMissing.push('contentUrl or embedUrl');
-  }
-  if (videoMissing.length > 0) {
-    fail(path, `VideoObject missing fields: ${videoMissing.join(', ')}`);
-  } else {
-    ok(`${path}: VideoObject (thumbnail ${String(video?.thumbnailUrl).split('/').pop()})`);
+  const final = await fetch(`${BASE}${targetPath}`, { redirect: 'manual' });
+  if (final.status !== 200) {
+    fail(path, `${expectedPath} answered ${final.status} instead of 200`);
+    return;
   }
 
-  const faqPage = nodes.find((node) => node['@type'] === 'FAQPage');
-  const questions = (faqPage?.mainEntity ?? []) as LdNode[];
-  const incomplete = questions.filter(
-    (question) => !question.name || !(question.acceptedAnswer as LdNode | undefined)?.text,
-  );
-  if (questions.length === 0 || incomplete.length > 0) {
-    fail(path, `FAQPage has ${questions.length} questions, ${incomplete.length} incomplete`);
-  } else {
-    ok(`${path}: FAQPage with ${questions.length} answered questions`);
-  }
-
-  // Inline SVG icons carry <title>s too; the document title is the one with
-  // the root layout's " | Šrilanka 26/27" suffix.
-  const pageTitle = decode(
-    [...html.matchAll(/<title>([^<]*)<\/title>/g)]
-      .map((match) => match[1])
-      .find((value) => value.includes(' | ')) ?? '',
-  );
-  const description = decode(metaContent(html, 'name', 'description') ?? '');
-  if (pageTitle.length > 60 || description.length === 0 || description.length > 155) {
-    fail(path, `title ${pageTitle.length} chars, description ${description.length} chars`);
-  } else {
-    ok(`${path}: title ${pageTitle.length} chars, description ${description.length} chars`);
-  }
-
-  if (!metaContent(html, 'property', 'og:image')) {
-    fail(path, 'missing og:image');
-  }
-
-  const searchable = [
-    pageTitle,
-    description,
-    metaContent(html, 'property', 'og:title') ?? '',
-    metaContent(html, 'property', 'og:description') ?? '',
-    JSON.stringify(nodes),
-  ].join(' ');
-  if (searchable.includes('TODO_GRIETA:')) {
-    fail(path, 'a TODO_GRIETA placeholder reached the metadata or JSON-LD');
-  } else {
-    ok(`${path}: no placeholder in metadata or JSON-LD`);
-  }
+  ok(`${path}: ${expectedStatus} straight to ${expectedPath}`);
 }
 
 async function firstBlogPath(): Promise<string | null> {
@@ -180,6 +118,21 @@ async function checkUrls(urls: string[], label: string) {
   }
   if (broken === 0) {
     ok(`${label}: all ${urls.length} URLs respond`);
+  }
+}
+
+async function checkNoRedirects(urls: string[], label: string) {
+  let redirected = 0;
+  for (const url of urls) {
+    const local = url.replace(/^https?:\/\/[^/]+/, BASE);
+    const response = await fetch(local, { redirect: 'manual' });
+    if (response.status >= 300 && response.status < 400) {
+      redirected += 1;
+      fail(label, `${url} redirects (${response.status}) to ${response.headers.get('location')}`);
+    }
+  }
+  if (redirected === 0) {
+    ok(`${label}: none of the ${urls.length} URLs redirects`);
   }
 }
 
@@ -219,14 +172,28 @@ async function main() {
     fail('blog', 'no blog URL found in sitemap');
   }
 
-  await validatePage('/produkti/meitenu-celojums-uz-srilanku', [
-    ['TouristTrip', ['name', 'description', 'provider', 'offers', 'itinerary', 'image']],
-  ]);
-  await validateGirlsTrip('/produkti/meitenu-celojums-uz-srilanku');
   await validatePage('/par-mani', [
     ['AboutPage', ['name', 'url', 'mainEntity']],
     ['Person', ['name', 'description']],
   ]);
+
+  // The girls trip page redirects to the pillar guide, and so does every
+  // older address that used to lead to it.
+  console.log('\nredirect checks');
+  const guidePath = '/celojums-uz-srilanku';
+  const dmQuery = 'utm_source=ig&utm_medium=dm-ad&utm_campaign=girls-trip-jan27';
+  await validateRedirect('/produkti/meitenu-celojums-uz-srilanku', 308, guidePath);
+  await validateRedirect('/trip', 308, guidePath);
+  await validateRedirect('/products/trip', 308, guidePath);
+  await validateRedirect('/celojums', 307, guidePath);
+  await validateRedirect('/celojums/dm-w', 307, `${guidePath}?${dmQuery}&utm_content=warm`);
+  await validateRedirect('/celojums/dm-lv', 307, `${guidePath}?${dmQuery}&utm_content=cold-lv`);
+  await validateRedirect(
+    '/celojums/dm-d',
+    307,
+    `${guidePath}?${dmQuery}&utm_content=cold-diaspora`,
+  );
+  await validateRedirect('/produkti/srilankas-brivdienu-konsultacijas', 307, guidePath);
 
   console.log('\nllms.txt checks');
   const llmsResponse = await fetch(`${BASE}/llms.txt`);
@@ -248,6 +215,7 @@ async function main() {
   const lastmodCount = [...sitemapXml.matchAll(/<lastmod>/g)].length;
   ok(`sitemap: ${sitemapUrls.length} URLs, ${lastmodCount} with lastmod`);
   await checkUrls(sitemapUrls, 'sitemap URLs');
+  await checkNoRedirects(sitemapUrls, 'sitemap URLs');
 
   console.log('\nimage SEO checks');
   for (const path of ['/', blogPath ?? '/blogi']) {
