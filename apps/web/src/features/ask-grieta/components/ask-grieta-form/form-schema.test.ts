@@ -4,7 +4,7 @@ import { VALIDATION } from '../../constants/validation-messages';
 import { type FormSchema, formSchema } from './form-schema';
 
 const valid: FormSchema = {
-  product: 'girls-trip',
+  product: 'consultation',
   name: 'Anna Bērziņa',
   country: 'LV',
   phone: '26 123 456',
@@ -52,5 +52,10 @@ describe('formSchema', () => {
 
   it('rejects products that do not exist', () => {
     expect(formSchema.safeParse({ ...valid, product: 'yacht' }).success).toBe(false);
+  });
+
+  it('no longer accepts the girls trip, while the offered topics still pass', () => {
+    expect(formSchema.safeParse({ ...valid, product: 'girls-trip' }).success).toBe(false);
+    expect(formSchema.safeParse({ ...valid, product: 'travel-plan' }).success).toBe(true);
   });
 });

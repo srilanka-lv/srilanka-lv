@@ -54,15 +54,14 @@ type TripPageAskButtonProps = {
 
 /**
  * Every "Uzdot jautājumu" on the girls trip page: opens the Ask Grieta drawer
- * with the girls trip preselected. The drawer reports its own ask-cta-view
- * and ask-open events, so this adds no tracking of its own.
+ * with no topic preselected. The drawer reports its own ask-cta-view and
+ * ask-open events, so this adds no tracking of its own.
  */
 export const TripPageAskButton: FunctionComponent<TripPageAskButtonProps> = ({
   placement,
   className,
 }) => (
   <AskGrietaCta
-    product="girls-trip"
     placement={`trip-page-${placement}`}
     entry="replaced-whatsapp"
     className={className}

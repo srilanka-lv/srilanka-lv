@@ -4,7 +4,7 @@ import type { AskGrietaLeadModel } from '../models/ask-grieta-lead-model';
 import { LEAD_SUBJECT_PREFIX, buildLeadEmail, buildReplyWhatsAppUrl } from './build-lead-email';
 
 const lead: AskGrietaLeadModel = {
-  product: 'girls-trip',
+  product: 'consultation',
   name: 'Anna Bērziņa',
   whatsapp: '+37126123456',
   country: 'LV',
@@ -23,7 +23,7 @@ describe('buildLeadEmail', () => {
   it('has a subject a phone notification rule can match', () => {
     const email = buildLeadEmail(lead, { to: 'sveiki@srilanka.lv', now });
 
-    expect(email.subject).toBe(`${LEAD_SUBJECT_PREFIX} Meiteņu ceļojums – Anna Bērziņa`);
+    expect(email.subject).toBe(`${LEAD_SUBJECT_PREFIX} 1:1 konsultācija – Anna Bērziņa`);
     expect(email.subject.startsWith('🔔 Jauns pieteikums:')).toBe(true);
     expect(email.to).toBe('sveiki@srilanka.lv');
   });
@@ -38,7 +38,7 @@ describe('buildLeadEmail', () => {
     const replyUrl = buildReplyWhatsAppUrl(lead);
 
     for (const body of [email.text, email.html]) {
-      expect(body).toContain('Meiteņu ceļojums');
+      expect(body).toContain('1:1 konsultācija');
       expect(body).toContain('Anna Bērziņa');
       expect(body).toContain('+37126123456');
       expect(body).toContain('anna@example.com');

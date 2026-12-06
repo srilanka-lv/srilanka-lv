@@ -33,7 +33,7 @@ Leads are not stored anywhere else.
 
 1. `bun mailpit:start`
 2. Set `EMAIL_TRANSPORT=mailpit` in `apps/web/.env.local`
-3. `bun web:dev`, open any page and press "Jautā Grietai" (or add `?ask=trip` to the URL)
+3. `bun web:dev`, open any page and press "Jautā Grietai" (or add `?ask=plan` to the URL)
 4. Send the form and read the lead email at http://localhost:8025
 
 In Mailpit mode the Resend contact step is skipped and logged.

@@ -4,7 +4,7 @@ import { MessageCircle } from 'lucide-react';
 import dynamic from 'next/dynamic';
 import { type FunctionComponent, useEffect, useState } from 'react';
 
-import { resolveDeepLinkProduct, resolvePageProduct } from '../../constants/ask-grieta-products';
+import { resolveDeepLinkProduct } from '../../constants/ask-grieta-products';
 import { GRIETA_PHOTO_SRC } from '../../constants/grieta-photo';
 import { openAskGrieta, preloadAskGrieta, useAskGrieta } from '../../stores/ask-grieta-store';
 import { getSessionStorage, rememberCampaign } from '../../utils/campaign';
@@ -94,7 +94,7 @@ const useCollapsedOnScroll = (): boolean => {
  * contact drawer; the drawer chunk is fetched when the browser is idle, or
  * earlier on hover/touch/focus of this button.
  *
- * `?ask` (or `?ask=trip|consultation|plan`) opens the drawer on load. Without
+ * `?ask` (or `?ask=consultation|plan`) opens the drawer on load. Without
  * that parameter it never opens on its own.
  */
 export const AskGrietaLauncher: FunctionComponent = () => {
@@ -116,8 +116,7 @@ export const AskGrietaLauncher: FunctionComponent = () => {
       openAskGrieta({
         entry: 'deep-link',
         placement: 'url',
-        product:
-          resolveDeepLinkProduct(params.get('ask')) ?? resolvePageProduct(window.location.pathname),
+        product: resolveDeepLinkProduct(params.get('ask')),
       });
 
       return;
@@ -147,13 +146,7 @@ export const AskGrietaLauncher: FunctionComponent = () => {
         onPointerEnter={preloadAskGrieta}
         onTouchStart={preloadAskGrieta}
         onFocus={preloadAskGrieta}
-        onClick={() =>
-          openAskGrieta({
-            entry: 'floating',
-            placement: 'floating-button',
-            product: resolvePageProduct(window.location.pathname),
-          })
-        }
+        onClick={() => openAskGrieta({ entry: 'floating', placement: 'floating-button' })}
       >
         <span className={labelStyle}>Jautā Grietai</span>
         <span className={avatarWrapStyle}>

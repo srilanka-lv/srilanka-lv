@@ -282,8 +282,8 @@ const AskGrietaDrawer: FunctionComponent = () => {
   }, [open, isDesktop]);
 
   // Every open request: start as a peek at the top, apply the product it came
-  // with and send one `ask-open`. A product the visitor chose wins over the
-  // floating button's page guess; an explicit CTA or ?ask=<product> wins over both.
+  // with and send one `ask-open`. The floating button carries no product, so it
+  // keeps what the visitor chose; an explicit CTA or ?ask=<product> replaces it.
   // biome-ignore lint/correctness/useExhaustiveDependencies: re-run per open request only
   useEffect(() => {
     if (requestId === 0 || !request || handledRequestRef.current === requestId) {
@@ -307,7 +307,7 @@ const AskGrietaDrawer: FunctionComponent = () => {
 
     const { entry, placement, product } = request;
 
-    if (product && (entry !== 'floating' || !form.getValues('product'))) {
+    if (product) {
       form.setValue('product', product);
     }
 
