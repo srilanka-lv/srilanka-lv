@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.24.0](https://github.com/srilanka-lv/srilanka-lv/compare/v1.23.0...v1.24.0) (2026-12-13)
+
+
+### Features
+
+* **flights:** ✈️ update flights data 2026-12-13 ([dd0029b](https://github.com/srilanka-lv/srilanka-lv/commit/dd0029b52aa016a743cc58387ae084d5056921f7))
+
 ## [1.23.0](https://github.com/srilanka-lv/srilanka-lv/compare/v1.22.0...v1.23.0) (2026-12-06)
 
 
