@@ -1,122 +1,121 @@
 {
-  "queriedOn": "2026-12-06",
+  "queriedOn": "2026-12-13",
   "months": [
     {
       "month": "2026-12",
       "label": "December 2026",
-      "averagePrice": 816,
-      "lowestPrice": 594,
+      "averagePrice": 1006,
+      "lowestPrice": 895,
       "dates": [
         {
-          "date": "2026-12-07",
+          "date": "2026-12-14",
           "cheapestFlight": {
-            "price": 827,
-            "totalDuration": 2075,
+            "price": 895,
+            "totalDuration": 1390,
             "stops": 2,
             "flights": [
               {
                 "airline": "Air Baltic",
                 "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/BT.png",
-                "flightNumber": "BT 481",
+                "flightNumber": "BT 305",
                 "departureAirport": {
                   "name": "Rīgas lidosta",
                   "id": "RIX",
-                  "time": "2026-12-07 12:45"
+                  "time": "2026-12-14 13:40"
                 },
                 "arrivalAirport": {
-                  "name": "Prāgas Vāclava Havela lidosta",
-                  "id": "PRG",
-                  "time": "2026-12-07 13:40"
+                  "name": "Helsinku-Vantā lidosta",
+                  "id": "HEL",
+                  "time": "2026-12-14 14:40"
                 },
-                "duration": 115,
+                "duration": 60,
                 "airplane": "Airbus A220-300 Passenger",
                 "travelClass": "Economy",
                 "legroom": "76 cm",
                 "extensions": [
                   "Average legroom (76 cm)",
                   "In-seat USB outlet",
-                  "Carbon emissions estimate: 117 kg"
+                  "Carbon emissions estimate: 75 kg"
                 ]
               },
               {
-                "airline": "Etihad",
-                "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/EY.png",
-                "flightNumber": "EY 156",
+                "airline": "Emirates",
+                "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+                "flightNumber": "EK 168",
                 "departureAirport": {
-                  "name": "Prāgas Vāclava Havela lidosta",
-                  "id": "PRG",
-                  "time": "2026-12-08 10:20"
+                  "name": "Helsinku-Vantā lidosta",
+                  "id": "HEL",
+                  "time": "2026-12-14 15:45"
                 },
                 "arrivalAirport": {
-                  "name": "Zayed International Airport",
-                  "id": "AUH",
-                  "time": "2026-12-08 19:15"
+                  "name": "Dubaijas Starptautiskā lidosta",
+                  "id": "DXB",
+                  "time": "2026-12-15 00:20"
                 },
-                "duration": 355,
-                "airplane": "Boeing 787-10",
+                "duration": 395,
+                "airplane": "Airbus A350",
                 "travelClass": "Economy",
-                "legroom": "79 cm",
+                "legroom": "81 cm",
                 "extensions": [
-                  "Average legroom (79 cm)",
+                  "Above average legroom (81 cm)",
                   "Wi-Fi for a fee",
-                  "In-seat power & USB outlets",
+                  "In-seat USB outlet",
                   "On-demand video",
-                  "Carbon emissions estimate: 254 kg"
+                  "Carbon emissions estimate: 456 kg"
                 ]
               },
               {
-                "airline": "Etihad",
-                "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/EY.png",
-                "flightNumber": "EY 394",
+                "airline": "flydubai",
+                "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/FZ.png",
+                "flightNumber": "FZ 549",
                 "departureAirport": {
-                  "name": "Zayed International Airport",
-                  "id": "AUH",
-                  "time": "2026-12-08 20:50"
+                  "name": "Dubaijas Starptautiskā lidosta",
+                  "id": "DXB",
+                  "time": "2026-12-15 10:20"
                 },
                 "arrivalAirport": {
                   "name": "Bandaranaikes starptautiskā lidosta",
                   "id": "CMB",
-                  "time": "2026-12-09 02:50"
+                  "time": "2026-12-15 16:20"
                 },
                 "duration": 270,
-                "airplane": "Airbus A320neo",
+                "airplane": "Boeing 737MAX 8 Passenger",
                 "travelClass": "Economy",
-                "legroom": "76 cm",
+                "legroom": "74 cm",
                 "extensions": [
-                  "Average legroom (76 cm)",
+                  "Below average legroom (74 cm)",
                   "In-seat USB outlet",
-                  "Stream media to your device",
-                  "Carbon emissions estimate: 234 kg"
-                ],
-                "overnight": true
+                  "On-demand video",
+                  "Carbon emissions estimate: 247 kg"
+                ]
               }
             ],
             "layovers": [
               {
-                "name": "Prāgas Vāclava Havela lidosta",
-                "id": "PRG",
-                "duration": 1240
+                "name": "Helsinku-Vantā lidosta",
+                "id": "HEL",
+                "duration": 65
               },
               {
-                "name": "Zayed International Airport",
-                "id": "AUH",
-                "duration": 95
+                "name": "Dubaijas Starptautiskā lidosta",
+                "id": "DXB",
+                "duration": 600
               }
             ],
             "carbonEmissions": {
-              "this_flight": 606000,
-              "typical_for_this_route": 607000,
-              "difference_percent": 0
+              "this_flight": 779000,
+              "typical_for_this_route": 701000,
+              "difference_percent": 11
             },
-            "bookingToken": "WyJDalJJUTNsNU1IRjZXRE5TTVhOQlN6RXhVRUZDUnkwdExTMHRMUzB0TFMxd2FucDJNVUZCUVVGQlIzTldVMUZKVDJSRGF6SkJFaEZDVkRRNE1YeEZXVEUxTm54RldUTTVOQm9MQ01hRkJSQUNHZ05GVlZJNEhIQ0l1d1U9IixbWyJSSVgiLCIyMDI2LTEyLTA3IiwiUFJHIixudWxsLCJCVCIsIjQ4MSJdLFsiUFJHIiwiMjAyNi0xMi0wOCIsIkFVSCIsbnVsbCwiRVkiLCIxNTYiXSxbIkFVSCIsIjIwMjYtMTItMDgiLCJDTUIiLG51bGwsIkVZIiwiMzk0Il1dXQ=="
+            "bookingToken": "WyJDalJJVkhkV1RYWTBWV2RHYnpCQlMydExZMEZDUnkwdExTMHRMUzB0TFhscFltSm5Oa0ZCUVVGQlIzTmxNRzkzVGpWRlZrZEJFaEZDVkRNd05YeEZTekUyT0h4R1dqVTBPUm9MQ011NkJSQUNHZ05GVlZJNEhIQzc4UVU9IixbWyJSSVgiLCIyMDI2LTEyLTE0IiwiSEVMIixudWxsLCJCVCIsIjMwNSJdLFsiSEVMIiwiMjAyNi0xMi0xNCIsIkRYQiIsbnVsbCwiRUsiLCIxNjgiXSxbIkRYQiIsIjIwMjYtMTItMTUiLCJDTUIiLG51bGwsIkZaIiwiNTQ5Il1dXQ=="
           }
         },
         {
-          "date": "2026-12-14",
+          "date": "2026-12-21",
           "cheapestFlight": {
-            "price": 594,
-            "totalDuration": 1120,
-            "stops": 3,
+            "price": 1082,
+            "totalDuration": 1000,
+            "stops": 2,
             "flights": [
               {
                 "airline": "Air Baltic",
@@ -125,12 +124,12 @@
                 "departureAirport": {
                   "name": "Rīgas lidosta",
                   "id": "RIX",
-                  "time": "2026-12-14 12:05"
+                  "time": "2026-12-21 12:05"
                 },
                 "arrivalAirport": {
                   "name": "Romas Fjumičīno lidosta",
                   "id": "FCO",
-                  "time": "2026-12-14 14:10"
+                  "time": "2026-12-21 14:10"
                 },
                 "duration": 185,
                 "airplane": "Airbus A220-300 Passenger",
@@ -139,7 +138,7 @@
                 "extensions": [
                   "Average legroom (76 cm)",
                   "In-seat USB outlet",
-                  "Carbon emissions estimate: 196 kg"
+                  "Carbon emissions estimate: 223 kg"
                 ]
               },
               {
@@ -149,12 +148,12 @@
                 "departureAirport": {
                   "name": "Romas Fjumičīno lidosta",
                   "id": "FCO",
-                  "time": "2026-12-14 14:55"
+                  "time": "2026-12-21 14:55"
                 },
                 "arrivalAirport": {
                   "name": "Dubaijas Starptautiskā lidosta",
                   "id": "DXB",
-                  "time": "2026-12-14 23:25"
+                  "time": "2026-12-21 23:25"
                 },
                 "duration": 330,
                 "airplane": "Airbus A380",
@@ -165,59 +164,34 @@
                   "Wi-Fi for a fee",
                   "In-seat power & USB outlets",
                   "On-demand video",
-                  "Carbon emissions estimate: 339 kg"
+                  "Carbon emissions estimate: 372 kg"
                 ]
               },
               {
                 "airline": "flydubai",
                 "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/FZ.png",
-                "flightNumber": "FZ 1025",
+                "flightNumber": "FZ 579",
                 "departureAirport": {
                   "name": "Dubaijas Starptautiskā lidosta",
                   "id": "DXB",
-                  "time": "2026-12-15 02:00"
-                },
-                "arrivalAirport": {
-                  "name": "Male lidosta",
-                  "id": "MLE",
-                  "time": "2026-12-15 07:15"
-                },
-                "duration": 255,
-                "airplane": "Boeing 737MAX 9 Passenger",
-                "travelClass": "Economy",
-                "legroom": "76 cm",
-                "extensions": [
-                  "Average legroom (76 cm)",
-                  "In-seat USB outlet",
-                  "On-demand video",
-                  "Carbon emissions estimate: 218 kg"
-                ],
-                "overnight": true
-              },
-              {
-                "airline": "flydubai",
-                "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/FZ.png",
-                "flightNumber": "FZ 1025",
-                "departureAirport": {
-                  "name": "Male lidosta",
-                  "id": "MLE",
-                  "time": "2026-12-15 08:15"
+                  "time": "2026-12-22 02:15"
                 },
                 "arrivalAirport": {
                   "name": "Bandaranaikes starptautiskā lidosta",
                   "id": "CMB",
-                  "time": "2026-12-15 10:15"
+                  "time": "2026-12-22 08:15"
                 },
-                "duration": 90,
-                "airplane": "Boeing 737MAX 9 Passenger",
+                "duration": 270,
+                "airplane": "Boeing 737MAX 8 Passenger",
                 "travelClass": "Economy",
                 "legroom": "76 cm",
                 "extensions": [
                   "Average legroom (76 cm)",
                   "In-seat USB outlet",
                   "On-demand video",
-                  "Carbon emissions estimate: 73 kg"
-                ]
+                  "Carbon emissions estimate: 239 kg"
+                ],
+                "overnight": true
               }
             ],
             "layovers": [
@@ -229,27 +203,22 @@
               {
                 "name": "Dubaijas Starptautiskā lidosta",
                 "id": "DXB",
-                "duration": 155
-              },
-              {
-                "name": "Male lidosta",
-                "id": "MLE",
-                "duration": 60
+                "duration": 170
               }
             ],
             "carbonEmissions": {
-              "this_flight": 829000,
-              "typical_for_this_route": 607000,
-              "difference_percent": 37
+              "this_flight": 836000,
+              "typical_for_this_route": 701000,
+              "difference_percent": 19
             },
-            "bookingToken": "WyJDalJJZUdWSVdETkpXREY2TmpSQlRFbDNhMmRDUnkwdExTMHRMUzB0TFc5NWVtSXhOMEZCUVVGQlIzTldVMUZuVG1admRFbEJFaGhDVkRZek0zeEZTems0ZkVaYU1UQXlOWHhHV2pFd01qVWFDd2k2endNUUFob0RSVlZTT0J4dzhQVUQiLFtbIlJJWCIsIjIwMjYtMTItMTQiLCJGQ08iLG51bGwsIkJUIiwiNjMzIl0sWyJGQ08iLCIyMDI2LTEyLTE0IiwiRFhCIixudWxsLCJFSyIsIjk4Il0sWyJEWEIiLCIyMDI2LTEyLTE1IiwiTUxFIixudWxsLCJGWiIsIjEwMjUiXSxbIk1MRSIsIjIwMjYtMTItMTUiLCJDTUIiLG51bGwsIkZaIiwiMTAyNSJdXV0="
+            "bookingToken": "WyJDalJJUlRWQ1FtUXdTbnBQT0ZGQlUwSnJWRUZDUnkwdExTMHRMUzB0TFhaMGRHa3lOVUZCUVVGQlIzTmxNSEJKVGtKVGIwdEJFaEJDVkRZek0zeEZTems0ZkVaYU5UYzVHZ3NJMk13R0VBSWFBMFZWVWpnY2NJV1BCdz09IixbWyJSSVgiLCIyMDI2LTEyLTIxIiwiRkNPIixudWxsLCJCVCIsIjYzMyJdLFsiRkNPIiwiMjAyNi0xMi0yMSIsIkRYQiIsbnVsbCwiRUsiLCI5OCJdLFsiRFhCIiwiMjAyNi0xMi0yMiIsIkNNQiIsbnVsbCwiRloiLCI1NzkiXV1d"
           }
         },
         {
-          "date": "2026-12-21",
+          "date": "2026-12-28",
           "cheapestFlight": {
-            "price": 916,
-            "totalDuration": 1035,
+            "price": 1040,
+            "totalDuration": 1755,
             "stops": 2,
             "flights": [
               {
@@ -259,21 +228,21 @@
                 "departureAirport": {
                   "name": "Rīgas lidosta",
                   "id": "RIX",
-                  "time": "2026-12-21 06:05"
+                  "time": "2026-12-28 06:05"
                 },
                 "arrivalAirport": {
                   "name": "Varšavas Šopēna lidosta",
                   "id": "WAW",
-                  "time": "2026-12-21 06:30"
+                  "time": "2026-12-28 06:30"
                 },
                 "duration": 85,
-                "airplane": "Embraer 195 E2",
+                "airplane": "Boeing 737MAX 8 Passenger",
                 "travelClass": "Economy",
                 "legroom": "74 cm",
                 "extensions": [
                   "Below average legroom (74 cm)",
-                  "In-seat power outlet",
-                  "Carbon emissions estimate: 71 kg"
+                  "In-seat power & USB outlets",
+                  "Carbon emissions estimate: 76 kg"
                 ]
               },
               {
@@ -283,12 +252,12 @@
                 "departureAirport": {
                   "name": "Varšavas Šopēna lidosta",
                   "id": "WAW",
-                  "time": "2026-12-21 09:40"
+                  "time": "2026-12-28 09:40"
                 },
                 "arrivalAirport": {
                   "name": "Zayed International Airport",
                   "id": "AUH",
-                  "time": "2026-12-21 19:05"
+                  "time": "2026-12-28 19:05"
                 },
                 "duration": 385,
                 "airplane": "Airbus A330",
@@ -298,24 +267,24 @@
                   "Above average legroom (81 cm)",
                   "In-seat USB outlet",
                   "On-demand video",
-                  "Carbon emissions estimate: 325 kg"
+                  "Carbon emissions estimate: 354 kg"
                 ]
               },
               {
                 "airline": "Etihad",
                 "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/EY.png",
-                "flightNumber": "EY 394",
+                "flightNumber": "EY 390",
                 "departureAirport": {
                   "name": "Zayed International Airport",
                   "id": "AUH",
-                  "time": "2026-12-21 20:50"
+                  "time": "2026-12-29 08:55"
                 },
                 "arrivalAirport": {
                   "name": "Bandaranaikes starptautiskā lidosta",
                   "id": "CMB",
-                  "time": "2026-12-22 02:50"
+                  "time": "2026-12-29 14:50"
                 },
-                "duration": 270,
+                "duration": 265,
                 "airplane": "Airbus A321",
                 "travelClass": "Economy",
                 "legroom": "76 cm",
@@ -324,9 +293,8 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "Stream media to your device",
-                  "Carbon emissions estimate: 277 kg"
-                ],
-                "overnight": true
+                  "Carbon emissions estimate: 328 kg"
+                ]
               }
             ],
             "layovers": [
@@ -338,117 +306,15 @@
               {
                 "name": "Zayed International Airport",
                 "id": "AUH",
-                "duration": 105
+                "duration": 830
               }
             ],
             "carbonEmissions": {
-              "this_flight": 674000,
-              "typical_for_this_route": 607000,
-              "difference_percent": 11
+              "this_flight": 760000,
+              "typical_for_this_route": 701000,
+              "difference_percent": 8
             },
-            "bookingToken": "WyJDalJJWjBKdVJqQlJUV3RyTTBsQlRHTlBNMEZDUnkwdExTMHRMUzB0ZVdsaVptc3hOMEZCUVVGQlIzTldVMUZ2UzBaYWVWVkJFaEZNVHpjNU5IeEZXVEUyTUh4RldUTTVOQm9MQ0x2TEJSQUNHZ05GVlZJNEhIRGpoZ1k9IixbWyJSSVgiLCIyMDI2LTEyLTIxIiwiV0FXIixudWxsLCJMTyIsIjc5NCJdLFsiV0FXIiwiMjAyNi0xMi0yMSIsIkFVSCIsbnVsbCwiRVkiLCIxNjAiXSxbIkFVSCIsIjIwMjYtMTItMjEiLCJDTUIiLG51bGwsIkVZIiwiMzk0Il1dXQ=="
-          }
-        },
-        {
-          "date": "2026-12-28",
-          "cheapestFlight": {
-            "price": 927,
-            "totalDuration": 1720,
-            "stops": 2,
-            "flights": [
-              {
-                "airline": "LOT",
-                "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/LO.png",
-                "flightNumber": "LO 782",
-                "departureAirport": {
-                  "name": "Rīgas lidosta",
-                  "id": "RIX",
-                  "time": "2026-12-28 18:40"
-                },
-                "arrivalAirport": {
-                  "name": "Varšavas Šopēna lidosta",
-                  "id": "WAW",
-                  "time": "2026-12-28 19:00"
-                },
-                "duration": 80,
-                "airplane": "Embraer 195",
-                "travelClass": "Economy",
-                "legroom": "79 cm",
-                "extensions": [
-                  "Average legroom (79 cm)",
-                  "Carbon emissions estimate: 80 kg"
-                ]
-              },
-              {
-                "airline": "Etihad",
-                "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/EY.png",
-                "flightNumber": "EY 160",
-                "departureAirport": {
-                  "name": "Varšavas Šopēna lidosta",
-                  "id": "WAW",
-                  "time": "2026-12-29 10:30"
-                },
-                "arrivalAirport": {
-                  "name": "Zayed International Airport",
-                  "id": "AUH",
-                  "time": "2026-12-29 19:10"
-                },
-                "duration": 340,
-                "airplane": "Airbus A330",
-                "travelClass": "Economy",
-                "legroom": "81 cm",
-                "extensions": [
-                  "Above average legroom (81 cm)",
-                  "In-seat USB outlet",
-                  "On-demand video",
-                  "Carbon emissions estimate: 325 kg"
-                ]
-              },
-              {
-                "airline": "Etihad",
-                "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/EY.png",
-                "flightNumber": "EY 394",
-                "departureAirport": {
-                  "name": "Zayed International Airport",
-                  "id": "AUH",
-                  "time": "2026-12-29 20:50"
-                },
-                "arrivalAirport": {
-                  "name": "Bandaranaikes starptautiskā lidosta",
-                  "id": "CMB",
-                  "time": "2026-12-30 02:50"
-                },
-                "duration": 270,
-                "airplane": "Airbus A320neo",
-                "travelClass": "Economy",
-                "legroom": "76 cm",
-                "extensions": [
-                  "Average legroom (76 cm)",
-                  "In-seat USB outlet",
-                  "Stream media to your device",
-                  "Carbon emissions estimate: 234 kg"
-                ],
-                "overnight": true
-              }
-            ],
-            "layovers": [
-              {
-                "name": "Varšavas Šopēna lidosta",
-                "id": "WAW",
-                "duration": 930
-              },
-              {
-                "name": "Zayed International Airport",
-                "id": "AUH",
-                "duration": 100
-              }
-            ],
-            "carbonEmissions": {
-              "this_flight": 640000,
-              "typical_for_this_route": 607000,
-              "difference_percent": 5
-            },
-            "bookingToken": "WyJDalJJWHpkUGVuTm9SekZtUkd0QlRVNTNURUZDUnkwdExTMHRMUzB0TFhsc1luTXhORUZCUVVGQlIzTldVMUpKU1VGMWQybEJFaEZNVHpjNE1ueEZXVEUyTUh4RldUTTVOQm9MQ0lmVUJSQUNHZ05GVlZJNEhIQ0trQVk9IixbWyJSSVgiLCIyMDI2LTEyLTI4IiwiV0FXIixudWxsLCJMTyIsIjc4MiJdLFsiV0FXIiwiMjAyNi0xMi0yOSIsIkFVSCIsbnVsbCwiRVkiLCIxNjAiXSxbIkFVSCIsIjIwMjYtMTItMjkiLCJDTUIiLG51bGwsIkVZIiwiMzk0Il1dXQ=="
+            "bookingToken": "WyJDalJJZURsTFgySXpUWGhXTURSQlMwOW5jSGRDUnkwdExTMHRMUzB0TFhsc1pHa3lORUZCUVVGQlIzTmxNSEJWUzFGMmVrdEJFaEZNVHpjNU5IeEZXVEUyTUh4RldUTTVNQm9MQ0lpc0JoQUNHZ05GVlZJNEhIRHQ2d1k9IixbWyJSSVgiLCIyMDI2LTEyLTI4IiwiV0FXIixudWxsLCJMTyIsIjc5NCJdLFsiV0FXIiwiMjAyNi0xMi0yOCIsIkFVSCIsbnVsbCwiRVkiLCIxNjAiXSxbIkFVSCIsIjIwMjYtMTItMjkiLCJDTUIiLG51bGwsIkVZIiwiMzkwIl1dXQ=="
           }
         }
       ]
@@ -456,235 +322,213 @@
     {
       "month": "2027-01",
       "label": "January 2027",
-      "averagePrice": 537,
-      "lowestPrice": 428,
+      "averagePrice": 559,
+      "lowestPrice": 420,
       "dates": [
         {
           "date": "2027-01-04",
           "cheapestFlight": {
-            "price": 652,
-            "totalDuration": 880,
-            "stops": 1,
-            "flights": [
-              {
-                "airline": "Turkish Airlines",
-                "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
-                "flightNumber": "TK 1758",
-                "departureAirport": {
-                  "name": "Rīgas lidosta",
-                  "id": "RIX",
-                  "time": "2027-01-04 11:40"
-                },
-                "arrivalAirport": {
-                  "name": "Istanbul Airport",
-                  "id": "IST",
-                  "time": "2027-01-04 16:05"
-                },
-                "duration": 205,
-                "airplane": "Boeing 737MAX 9 Passenger",
-                "travelClass": "Economy",
-                "legroom": "76 cm",
-                "extensions": [
-                  "Average legroom (76 cm)",
-                  "Wi-Fi for a fee",
-                  "In-seat USB outlet",
-                  "On-demand video",
-                  "Carbon emissions estimate: 151 kg"
-                ]
-              },
-              {
-                "airline": "Turkish Airlines",
-                "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
-                "flightNumber": "TK 730",
-                "departureAirport": {
-                  "name": "Istanbul Airport",
-                  "id": "IST",
-                  "time": "2027-01-04 19:15"
-                },
-                "arrivalAirport": {
-                  "name": "Bandaranaikes starptautiskā lidosta",
-                  "id": "CMB",
-                  "time": "2027-01-05 05:50"
-                },
-                "duration": 485,
-                "airplane": "Boeing 787",
-                "travelClass": "Economy",
-                "legroom": "79 cm",
-                "extensions": [
-                  "Average legroom (79 cm)",
-                  "Wi-Fi for a fee",
-                  "In-seat USB outlet",
-                  "On-demand video",
-                  "Carbon emissions estimate: 362 kg"
-                ],
-                "overnight": true
-              }
-            ],
-            "layovers": [
-              {
-                "name": "Istanbul Airport",
-                "id": "IST",
-                "duration": 190
-              }
-            ],
-            "carbonEmissions": {
-              "this_flight": 514000,
-              "typical_for_this_route": 607000,
-              "difference_percent": -15
-            },
-            "bookingToken": "WyJDalJJZVMweU5USnhNR0o2UTI5QlVXbFhZa0ZDUnkwdExTMHRMUzB0TFc5NWMyd3hOMEZCUVVGQlIzTldVMUpOU0hvM1ZFOUJFZ3hVU3pFM05UaDhWRXMzTXpBYUN3anMvQU1RQWhvRFJWVlNPQnh3ZzZjRSIsW1siUklYIiwiMjAyNy0wMS0wNCIsIklTVCIsbnVsbCwiVEsiLCIxNzU4Il0sWyJJU1QiLCIyMDI3LTAxLTA0IiwiQ01CIixudWxsLCJUSyIsIjczMCJdXV0="
-          }
-        },
-        {
-          "date": "2027-01-11",
-          "cheapestFlight": {
-            "price": 633,
-            "totalDuration": 2200,
-            "stops": 2,
-            "flights": [
-              {
-                "airline": "LOT",
-                "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/LO.png",
-                "flightNumber": "LO 794",
-                "departureAirport": {
-                  "name": "Rīgas lidosta",
-                  "id": "RIX",
-                  "time": "2027-01-11 06:05"
-                },
-                "arrivalAirport": {
-                  "name": "Varšavas Šopēna lidosta",
-                  "id": "WAW",
-                  "time": "2027-01-11 06:30"
-                },
-                "duration": 85,
-                "airplane": "Embraer 195 E2",
-                "travelClass": "Economy",
-                "legroom": "74 cm",
-                "extensions": [
-                  "Below average legroom (74 cm)",
-                  "In-seat power outlet",
-                  "Carbon emissions estimate: 71 kg"
-                ]
-              },
-              {
-                "airline": "LOT",
-                "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/LO.png",
-                "flightNumber": "LO 71",
-                "departureAirport": {
-                  "name": "Varšavas Šopēna lidosta",
-                  "id": "WAW",
-                  "time": "2027-01-11 17:20"
-                },
-                "arrivalAirport": {
-                  "name": "Deli starptautiskā lidosta",
-                  "id": "DEL",
-                  "time": "2027-01-12 05:10"
-                },
-                "duration": 440,
-                "airplane": "Boeing 787",
-                "travelClass": "Economy",
-                "legroom": "79 cm",
-                "extensions": [
-                  "Average legroom (79 cm)",
-                  "In-seat power & USB outlets",
-                  "On-demand video",
-                  "Carbon emissions estimate: 292 kg"
-                ],
-                "overnight": true
-              },
-              {
-                "airline": "SriLankan",
-                "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/UL.png",
-                "flightNumber": "UL 196",
-                "departureAirport": {
-                  "name": "Deli starptautiskā lidosta",
-                  "id": "DEL",
-                  "time": "2027-01-12 18:40"
-                },
-                "arrivalAirport": {
-                  "name": "Bandaranaikes starptautiskā lidosta",
-                  "id": "CMB",
-                  "time": "2027-01-12 22:15"
-                },
-                "duration": 215,
-                "airplane": "Airbus A321 (Sharklets)",
-                "travelClass": "Economy",
-                "legroom": "76 cm",
-                "extensions": [
-                  "Average legroom (76 cm)",
-                  "Wi-Fi for a fee",
-                  "In-seat USB outlet",
-                  "On-demand video",
-                  "Carbon emissions estimate: 217 kg"
-                ]
-              }
-            ],
-            "layovers": [
-              {
-                "name": "Varšavas Šopēna lidosta",
-                "id": "WAW",
-                "duration": 650
-              },
-              {
-                "name": "Deli starptautiskā lidosta",
-                "id": "DEL",
-                "duration": 810
-              }
-            ],
-            "carbonEmissions": {
-              "this_flight": 581000,
-              "typical_for_this_route": 607000,
-              "difference_percent": -4
-            },
-            "bookingToken": "WyJDalJJVm00dGJGQm5iaTFaVGpoQlMxRmxWbEZDUnkwdExTMHRjR1ppYlhreE1TMXVNa0ZCUVVGQlIzTldVMUpSU2pkcVUzZEJFaEJNVHpjNU5IeE1UemN4ZkZWTU1UazJHZ3NJbHU0REVBSWFBMFZWVWpnY2NKS1hCQT09IixbWyJSSVgiLCIyMDI3LTAxLTExIiwiV0FXIixudWxsLCJMTyIsIjc5NCJdLFsiV0FXIiwiMjAyNy0wMS0xMSIsIkRFTCIsbnVsbCwiTE8iLCI3MSJdLFsiREVMIiwiMjAyNy0wMS0xMiIsIkNNQiIsbnVsbCwiVUwiLCIxOTYiXV1d"
-          }
-        },
-        {
-          "date": "2027-01-18",
-          "cheapestFlight": {
-            "price": 433,
-            "totalDuration": 1425,
-            "stops": 2,
+            "price": 723,
+            "totalDuration": 1025,
+            "stops": 3,
             "flights": [
               {
                 "airline": "Air Baltic",
                 "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/BT.png",
-                "flightNumber": "BT 619",
+                "flightNumber": "BT 305",
                 "departureAirport": {
                   "name": "Rīgas lidosta",
                   "id": "RIX",
-                  "time": "2027-01-18 17:00"
+                  "time": "2027-01-04 13:40"
                 },
                 "arrivalAirport": {
-                  "name": "Shiphola",
-                  "id": "AMS",
-                  "time": "2027-01-18 18:25"
+                  "name": "Helsinku-Vantā lidosta",
+                  "id": "HEL",
+                  "time": "2027-01-04 14:40"
                 },
-                "duration": 145,
+                "duration": 60,
                 "airplane": "Airbus A220-300 Passenger",
                 "travelClass": "Economy",
                 "legroom": "76 cm",
                 "extensions": [
                   "Average legroom (76 cm)",
                   "In-seat USB outlet",
-                  "Carbon emissions estimate: 151 kg"
+                  "Carbon emissions estimate: 76 kg"
                 ]
               },
               {
-                "airline": "Etihad",
-                "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/EY.png",
-                "flightNumber": "EY 42",
+                "airline": "Emirates",
+                "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+                "flightNumber": "EK 168",
                 "departureAirport": {
-                  "name": "Shiphola",
-                  "id": "AMS",
-                  "time": "2027-01-18 21:20"
+                  "name": "Helsinku-Vantā lidosta",
+                  "id": "HEL",
+                  "time": "2027-01-04 15:45"
                 },
                 "arrivalAirport": {
-                  "name": "Zayed International Airport",
-                  "id": "AUH",
-                  "time": "2027-01-19 06:50"
+                  "name": "Dubaijas Starptautiskā lidosta",
+                  "id": "DXB",
+                  "time": "2027-01-05 00:20"
                 },
-                "duration": 390,
+                "duration": 395,
+                "airplane": "Airbus A350",
+                "travelClass": "Economy",
+                "legroom": "81 cm",
+                "extensions": [
+                  "Above average legroom (81 cm)",
+                  "Wi-Fi for a fee",
+                  "In-seat USB outlet",
+                  "On-demand video",
+                  "Carbon emissions estimate: 456 kg"
+                ]
+              },
+              {
+                "airline": "flydubai",
+                "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/FZ.png",
+                "flightNumber": "FZ 1025",
+                "departureAirport": {
+                  "name": "Dubaijas Starptautiskā lidosta",
+                  "id": "DXB",
+                  "time": "2027-01-05 02:00"
+                },
+                "arrivalAirport": {
+                  "name": "Male lidosta",
+                  "id": "MLE",
+                  "time": "2027-01-05 07:15"
+                },
+                "duration": 255,
+                "airplane": "Boeing 737MAX 8 Passenger",
+                "travelClass": "Economy",
+                "legroom": "76 cm",
+                "extensions": [
+                  "Average legroom (76 cm)",
+                  "In-seat USB outlet",
+                  "On-demand video",
+                  "Carbon emissions estimate: 240 kg"
+                ],
+                "overnight": true
+              },
+              {
+                "airline": "flydubai",
+                "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/FZ.png",
+                "flightNumber": "FZ 1025",
+                "departureAirport": {
+                  "name": "Male lidosta",
+                  "id": "MLE",
+                  "time": "2027-01-05 08:15"
+                },
+                "arrivalAirport": {
+                  "name": "Bandaranaikes starptautiskā lidosta",
+                  "id": "CMB",
+                  "time": "2027-01-05 10:15"
+                },
+                "duration": 90,
+                "airplane": "Boeing 737MAX 8 Passenger",
+                "travelClass": "Economy",
+                "legroom": "76 cm",
+                "extensions": [
+                  "Average legroom (76 cm)",
+                  "In-seat USB outlet",
+                  "On-demand video",
+                  "Carbon emissions estimate: 88 kg"
+                ]
+              }
+            ],
+            "layovers": [
+              {
+                "name": "Helsinku-Vantā lidosta",
+                "id": "HEL",
+                "duration": 65
+              },
+              {
+                "name": "Dubaijas Starptautiskā lidosta",
+                "id": "DXB",
+                "duration": 100
+              },
+              {
+                "name": "Male lidosta",
+                "id": "MLE",
+                "duration": 60
+              }
+            ],
+            "carbonEmissions": {
+              "this_flight": 862000,
+              "typical_for_this_route": 701000,
+              "difference_percent": 23
+            },
+            "bookingToken": "WyJDalJJWVU1VE9EazBjMFZIYldkQlV5MDJWRkZDUnkwdExTMHRMUzB0TFhaM2JtUXhNMEZCUVVGQlIzTmxNSEJuUVdOaGFYVkJFaGxDVkRNd05YeEZTekUyT0h4R1dqRXdNalY4UmxveE1ESTFHZ3NJd3JRRUVBSWFBMFZWVWpnY2NPN2dCQT09IixbWyJSSVgiLCIyMDI3LTAxLTA0IiwiSEVMIixudWxsLCJCVCIsIjMwNSJdLFsiSEVMIiwiMjAyNy0wMS0wNCIsIkRYQiIsbnVsbCwiRUsiLCIxNjgiXSxbIkRYQiIsIjIwMjctMDEtMDUiLCJNTEUiLG51bGwsIkZaIiwiMTAyNSJdLFsiTUxFIiwiMjAyNy0wMS0wNSIsIkNNQiIsbnVsbCwiRloiLCIxMDI1Il1dXQ=="
+          }
+        },
+        {
+          "date": "2027-01-11",
+          "cheapestFlight": {
+            "price": 665,
+            "totalDuration": 1455,
+            "stops": 2,
+            "flights": [
+              {
+                "airline": "Finnair",
+                "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/AY.png",
+                "flightNumber": "AY 1078",
+                "departureAirport": {
+                  "name": "Rīgas lidosta",
+                  "id": "RIX",
+                  "time": "2027-01-11 22:10"
+                },
+                "arrivalAirport": {
+                  "name": "Helsinku-Vantā lidosta",
+                  "id": "HEL",
+                  "time": "2027-01-11 23:25"
+                },
+                "duration": 75,
+                "airplane": "ATR 72",
+                "travelClass": "Economy",
+                "legroom": "76 cm",
+                "extensions": [
+                  "Average legroom (76 cm)",
+                  "Carbon emissions estimate: 68 kg"
+                ]
+              },
+              {
+                "airline": "Qatar Airways",
+                "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/QR.png",
+                "flightNumber": "QR 304",
+                "departureAirport": {
+                  "name": "Helsinku-Vantā lidosta",
+                  "id": "HEL",
+                  "time": "2027-01-12 08:50"
+                },
+                "arrivalAirport": {
+                  "name": "Hamada Starptautiskā lidosta",
+                  "id": "DOH",
+                  "time": "2027-01-12 15:50"
+                },
+                "duration": 360,
+                "airplane": "Boeing 787",
+                "travelClass": "Economy",
+                "legroom": "79 cm",
+                "extensions": [
+                  "Average legroom (79 cm)",
+                  "In-seat power & USB outlets",
+                  "On-demand video",
+                  "Carbon emissions estimate: 427 kg"
+                ]
+              },
+              {
+                "airline": "Qatar Airways",
+                "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/QR.png",
+                "flightNumber": "QR 658",
+                "departureAirport": {
+                  "name": "Hamada Starptautiskā lidosta",
+                  "id": "DOH",
+                  "time": "2027-01-12 18:40"
+                },
+                "arrivalAirport": {
+                  "name": "Bandaranaikes starptautiskā lidosta",
+                  "id": "CMB",
+                  "time": "2027-01-13 01:55"
+                },
+                "duration": 285,
                 "airplane": "Boeing 787",
                 "travelClass": "Economy",
                 "legroom": "79 cm",
@@ -693,9 +537,86 @@
                   "Wi-Fi for a fee",
                   "In-seat power & USB outlets",
                   "On-demand video",
-                  "Carbon emissions estimate: 288 kg"
-                ],
-                "overnight": true
+                  "Carbon emissions estimate: 230 kg"
+                ]
+              }
+            ],
+            "layovers": [
+              {
+                "name": "Helsinku-Vantā lidosta",
+                "id": "HEL",
+                "duration": 565
+              },
+              {
+                "name": "Hamada Starptautiskā lidosta",
+                "id": "DOH",
+                "duration": 170
+              }
+            ],
+            "carbonEmissions": {
+              "this_flight": 726000,
+              "typical_for_this_route": 701000,
+              "difference_percent": 4
+            },
+            "bookingToken": "WyJDalJJUkZKV2JXcEpjV2xUZG1OQlZIUTFibEZDUnkwdExTMHRMUzF2ZVdkdU1pMXVNVUZCUVVGQlIzTmxNSEJyUzFNd05uTkJFaEpCV1RFd056aDhVVkl6TURSOFVWSTJOVGdhQ3dpSmh3UVFBaG9EUlZWU09CeHc3SzhFIixbWyJSSVgiLCIyMDI3LTAxLTExIiwiSEVMIixudWxsLCJBWSIsIjEwNzgiXSxbIkhFTCIsIjIwMjctMDEtMTIiLCJET0giLG51bGwsIlFSIiwiMzA0Il0sWyJET0giLCIyMDI3LTAxLTEyIiwiQ01CIixudWxsLCJRUiIsIjY1OCJdXV0="
+          }
+        },
+        {
+          "date": "2027-01-18",
+          "cheapestFlight": {
+            "price": 426,
+            "totalDuration": 2015,
+            "stops": 2,
+            "flights": [
+              {
+                "airline": "Air Baltic",
+                "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/BT.png",
+                "flightNumber": "BT 271",
+                "departureAirport": {
+                  "name": "Rīgas lidosta",
+                  "id": "RIX",
+                  "time": "2027-01-18 07:10"
+                },
+                "arrivalAirport": {
+                  "name": "Vīnes starptautiskā lidosta",
+                  "id": "VIE",
+                  "time": "2027-01-18 08:10"
+                },
+                "duration": 120,
+                "airplane": "Airbus A220-300 Passenger",
+                "travelClass": "Economy",
+                "legroom": "76 cm",
+                "extensions": [
+                  "Average legroom (76 cm)",
+                  "In-seat USB outlet",
+                  "Carbon emissions estimate: 157 kg"
+                ]
+              },
+              {
+                "airline": "Etihad",
+                "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/EY.png",
+                "flightNumber": "EY 154",
+                "departureAirport": {
+                  "name": "Vīnes starptautiskā lidosta",
+                  "id": "VIE",
+                  "time": "2027-01-18 10:35"
+                },
+                "arrivalAirport": {
+                  "name": "Zayed International Airport",
+                  "id": "AUH",
+                  "time": "2027-01-18 19:20"
+                },
+                "duration": 345,
+                "airplane": "Boeing 787",
+                "travelClass": "Economy",
+                "legroom": "79 cm",
+                "extensions": [
+                  "Average legroom (79 cm)",
+                  "Wi-Fi for a fee",
+                  "In-seat power & USB outlets",
+                  "On-demand video",
+                  "Carbon emissions estimate: 282 kg"
+                ]
               },
               {
                 "airline": "Etihad",
@@ -720,77 +641,77 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "Stream media to your device",
-                  "Carbon emissions estimate: 277 kg"
+                  "Carbon emissions estimate: 327 kg"
                 ]
               }
             ],
             "layovers": [
               {
-                "name": "Shiphola",
-                "id": "AMS",
-                "duration": 175
+                "name": "Vīnes starptautiskā lidosta",
+                "id": "VIE",
+                "duration": 145
               },
               {
                 "name": "Zayed International Airport",
                 "id": "AUH",
-                "duration": 445
+                "duration": 1135
               }
             ],
             "carbonEmissions": {
-              "this_flight": 717000,
-              "typical_for_this_route": 607000,
-              "difference_percent": 18
+              "this_flight": 767000,
+              "typical_for_this_route": 701000,
+              "difference_percent": 9
             },
-            "bookingToken": "WyJDalJJWHpkUGVuTm9SekZtUkd0QlRVNTNlV2RDUnkwdExTMHRMUzB0TFhsc1luTXhORUZCUVVGQlIzTldVMUpWVFRBMFkwTkJFaEJDVkRZeE9YeEZXVFF5ZkVWWk16azJHZ3NJajlJQ0VBSWFBMFZWVWpnY2NKUHVBZz09IixbWyJSSVgiLCIyMDI3LTAxLTE4IiwiQU1TIixudWxsLCJCVCIsIjYxOSJdLFsiQU1TIiwiMjAyNy0wMS0xOCIsIkFVSCIsbnVsbCwiRVkiLCI0MiJdLFsiQVVIIiwiMjAyNy0wMS0xOSIsIkNNQiIsbnVsbCwiRVkiLCIzOTYiXV1d"
+            "bookingToken": "WyJDalJJYkVSalNIbzFVa2xCVlVsQlZVOXVNR2RDUnkwdExTMHRMVzk1WjJveE5DMXVNa0ZCUVVGQlIzTmxNSEJ6U0dGM2FGbEJFaEZDVkRJM01YeEZXVEUxTkh4RldUTTVOaG9MQ01MTUFoQUNHZ05GVlZJNEhIRFI1Z0k9IixbWyJSSVgiLCIyMDI3LTAxLTE4IiwiVklFIixudWxsLCJCVCIsIjI3MSJdLFsiVklFIiwiMjAyNy0wMS0xOCIsIkFVSCIsbnVsbCwiRVkiLCIxNTQiXSxbIkFVSCIsIjIwMjctMDEtMTkiLCJDTUIiLG51bGwsIkVZIiwiMzk2Il1dXQ=="
           }
         },
         {
           "date": "2027-01-25",
           "cheapestFlight": {
-            "price": 428,
-            "totalDuration": 1395,
+            "price": 420,
+            "totalDuration": 2075,
             "stops": 2,
             "flights": [
               {
                 "airline": "Air Baltic",
                 "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/BT.png",
-                "flightNumber": "BT 633",
+                "flightNumber": "BT 481",
                 "departureAirport": {
                   "name": "Rīgas lidosta",
                   "id": "RIX",
-                  "time": "2027-01-25 12:05"
+                  "time": "2027-01-25 12:45"
                 },
                 "arrivalAirport": {
-                  "name": "Romas Fjumičīno lidosta",
-                  "id": "FCO",
-                  "time": "2027-01-25 14:10"
+                  "name": "Prāgas Vāclava Havela lidosta",
+                  "id": "PRG",
+                  "time": "2027-01-25 13:40"
                 },
-                "duration": 185,
+                "duration": 115,
                 "airplane": "Airbus A220-300 Passenger",
                 "travelClass": "Economy",
                 "legroom": "76 cm",
                 "extensions": [
                   "Average legroom (76 cm)",
                   "In-seat USB outlet",
-                  "Carbon emissions estimate: 200 kg"
+                  "Carbon emissions estimate: 154 kg"
                 ]
               },
               {
                 "airline": "Etihad",
                 "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/EY.png",
-                "flightNumber": "EY 84",
+                "flightNumber": "EY 156",
                 "departureAirport": {
-                  "name": "Romas Fjumičīno lidosta",
-                  "id": "FCO",
-                  "time": "2027-01-25 22:00"
+                  "name": "Prāgas Vāclava Havela lidosta",
+                  "id": "PRG",
+                  "time": "2027-01-26 10:20"
                 },
                 "arrivalAirport": {
                   "name": "Zayed International Airport",
                   "id": "AUH",
-                  "time": "2027-01-26 07:05"
+                  "time": "2027-01-26 19:15"
                 },
-                "duration": 365,
-                "airplane": "Boeing 787",
+                "duration": 355,
+                "airplane": "Boeing 787-10",
                 "travelClass": "Economy",
                 "legroom": "79 cm",
                 "extensions": [
@@ -798,55 +719,54 @@
                   "Wi-Fi for a fee",
                   "In-seat power & USB outlets",
                   "On-demand video",
-                  "Carbon emissions estimate: 269 kg"
-                ],
-                "overnight": true
+                  "Carbon emissions estimate: 268 kg"
+                ]
               },
               {
                 "airline": "Etihad",
                 "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/EY.png",
-                "flightNumber": "EY 390",
+                "flightNumber": "EY 394",
                 "departureAirport": {
                   "name": "Zayed International Airport",
                   "id": "AUH",
-                  "time": "2027-01-26 08:55"
+                  "time": "2027-01-26 20:50"
                 },
                 "arrivalAirport": {
                   "name": "Bandaranaikes starptautiskā lidosta",
                   "id": "CMB",
-                  "time": "2027-01-26 14:50"
+                  "time": "2027-01-27 02:50"
                 },
-                "duration": 265,
-                "airplane": "Airbus A321",
+                "duration": 270,
+                "airplane": "Airbus A320neo",
                 "travelClass": "Economy",
                 "legroom": "76 cm",
                 "extensions": [
                   "Average legroom (76 cm)",
-                  "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "Stream media to your device",
-                  "Carbon emissions estimate: 277 kg"
-                ]
+                  "Carbon emissions estimate: 257 kg"
+                ],
+                "overnight": true
               }
             ],
             "layovers": [
               {
-                "name": "Romas Fjumičīno lidosta",
-                "id": "FCO",
-                "duration": 470
+                "name": "Prāgas Vāclava Havela lidosta",
+                "id": "PRG",
+                "duration": 1240
               },
               {
                 "name": "Zayed International Airport",
                 "id": "AUH",
-                "duration": 110
+                "duration": 95
               }
             ],
             "carbonEmissions": {
-              "this_flight": 747000,
-              "typical_for_this_route": 607000,
-              "difference_percent": 23
+              "this_flight": 680000,
+              "typical_for_this_route": 701000,
+              "difference_percent": -3
             },
-            "bookingToken": "WyJDalJJUTNsNU1IRjZXRE5TTVhOQlN6RTBVV2RDUnkwdExTMHRMUzB0TFMxd2FucDJNVUZCUVVGQlIzTldVMUpqVFhjeE5VdEJFaEJDVkRZek0zeEZXVGcwZkVWWk16a3dHZ3NJM3MwQ0VBSWFBMFZWVWpnY2NMUHBBZz09IixbWyJSSVgiLCIyMDI3LTAxLTI1IiwiRkNPIixudWxsLCJCVCIsIjYzMyJdLFsiRkNPIiwiMjAyNy0wMS0yNSIsIkFVSCIsbnVsbCwiRVkiLCI4NCJdLFsiQVVIIiwiMjAyNy0wMS0yNiIsIkNNQiIsbnVsbCwiRVkiLCIzOTAiXV1d"
+            "bookingToken": "WyJDalJJTVhCVlZWZzRSR2s0WjFWQldFZHpTRkZDUnkwdExTMHRMUzB0ZG5kaVkyd3lNVUZCUVVGQlIzTmxNSEZCUm5scWIzbEJFaEZDVkRRNE1YeEZXVEUxTm54RldUTTVOQm9MQ0k3SUFoQUNHZ05GVlZJNEhIRHg0UUk9IixbWyJSSVgiLCIyMDI3LTAxLTI1IiwiUFJHIixudWxsLCJCVCIsIjQ4MSJdLFsiUFJHIiwiMjAyNy0wMS0yNiIsIkFVSCIsbnVsbCwiRVkiLCIxNTYiXSxbIkFVSCIsIjIwMjctMDEtMjYiLCJDTUIiLG51bGwsIkVZIiwiMzk0Il1dXQ=="
           }
         }
       ]
@@ -854,13 +774,13 @@
     {
       "month": "2027-02",
       "label": "February 2027",
-      "averagePrice": 424,
-      "lowestPrice": 421,
+      "averagePrice": 428,
+      "lowestPrice": 420,
       "dates": [
         {
           "date": "2027-02-01",
           "cheapestFlight": {
-            "price": 431,
+            "price": 430,
             "totalDuration": 1425,
             "stops": 2,
             "flights": [
@@ -885,7 +805,7 @@
                 "extensions": [
                   "Average legroom (76 cm)",
                   "In-seat USB outlet",
-                  "Carbon emissions estimate: 145 kg"
+                  "Carbon emissions estimate: 206 kg"
                 ]
               },
               {
@@ -911,7 +831,7 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "On-demand video",
-                  "Carbon emissions estimate: 420 kg"
+                  "Carbon emissions estimate: 468 kg"
                 ],
                 "overnight": true
               },
@@ -937,7 +857,7 @@
                   "Average legroom (76 cm)",
                   "In-seat USB outlet",
                   "Stream media to your device",
-                  "Carbon emissions estimate: 268 kg"
+                  "Carbon emissions estimate: 310 kg"
                 ]
               }
             ],
@@ -954,17 +874,17 @@
               }
             ],
             "carbonEmissions": {
-              "this_flight": 834000,
-              "typical_for_this_route": 607000,
-              "difference_percent": 37
+              "this_flight": 985000,
+              "typical_for_this_route": 701000,
+              "difference_percent": 41
             },
-            "bookingToken": "WyJDalJJV0Zoa1IzTjJiM2hpTlRCQlMxZzFUMEZDUnkwdExTMHRMUzB0TFMxMmRHTnZNMEZCUVVGQlIzTldVMUpyUkRsaWVXRkJFaEJDVkRZd00zeEZXVFUyZkVWWk16azJHZ3NJL004Q0VBSWFBMFZWVWpnY2NPbnJBZz09IixbWyJSSVgiLCIyMDI3LTAyLTAxIiwiQlJVIixudWxsLCJCVCIsIjYwMyJdLFsiQlJVIiwiMjAyNy0wMi0wMSIsIkFVSCIsbnVsbCwiRVkiLCI1NiJdLFsiQVVIIiwiMjAyNy0wMi0wMiIsIkNNQiIsbnVsbCwiRVkiLCIzOTYiXV1d"
+            "bookingToken": "WyJDalJJWmtSMldreEthMkU0U2pSQlZERlhXV2RDUnkwdExTMHRMVzk1WTNjeU5pMXVNa0ZCUVVGQlIzTmxNSEZGVDI5d1VVZEJFaEJDVkRZd00zeEZXVFUyZkVWWk16azJHZ3NJNWM4Q0VBSWFBMFZWVWpnY2NKWHFBZz09IixbWyJSSVgiLCIyMDI3LTAyLTAxIiwiQlJVIixudWxsLCJCVCIsIjYwMyJdLFsiQlJVIiwiMjAyNy0wMi0wMSIsIkFVSCIsbnVsbCwiRVkiLCI1NiJdLFsiQVVIIiwiMjAyNy0wMi0wMiIsIkNNQiIsbnVsbCwiRVkiLCIzOTYiXV1d"
           }
         },
         {
           "date": "2027-02-08",
           "cheapestFlight": {
-            "price": 421,
+            "price": 420,
             "totalDuration": 3120,
             "stops": 2,
             "flights": [
@@ -989,7 +909,7 @@
                 "extensions": [
                   "Average legroom (76 cm)",
                   "In-seat USB outlet",
-                  "Carbon emissions estimate: 107 kg"
+                  "Carbon emissions estimate: 158 kg"
                 ]
               },
               {
@@ -1015,7 +935,7 @@
                   "Wi-Fi for a fee",
                   "In-seat power & USB outlets",
                   "On-demand video",
-                  "Carbon emissions estimate: 257 kg"
+                  "Carbon emissions estimate: 272 kg"
                 ]
               },
               {
@@ -1041,7 +961,7 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "Stream media to your device",
-                  "Carbon emissions estimate: 281 kg"
+                  "Carbon emissions estimate: 332 kg"
                 ]
               }
             ],
@@ -1058,164 +978,165 @@
               }
             ],
             "carbonEmissions": {
-              "this_flight": 646000,
-              "typical_for_this_route": 607000,
-              "difference_percent": 6
+              "this_flight": 763000,
+              "typical_for_this_route": 701000,
+              "difference_percent": 9
             },
-            "bookingToken": "WyJDalJJWDBWeFVVZEJkRzQzZUZGQlNqZE5kMEZDUnkwdExTMHRMUzB0TFhCbVozSXhOa0ZCUVVGQlIzTldVMUp2VEZWTlozTkJFaEZDVkRRNE1YeEZXVEUxTm54RldUTTVOaG9MQ0s3SUFoQUNHZ05GVlZJNEhIREs0d0k9IixbWyJSSVgiLCIyMDI3LTAyLTA4IiwiUFJHIixudWxsLCJCVCIsIjQ4MSJdLFsiUFJHIiwiMjAyNy0wMi0wOSIsIkFVSCIsbnVsbCwiRVkiLCIxNTYiXSxbIkFVSCIsIjIwMjctMDItMTAiLCJDTUIiLG51bGwsIkVZIiwiMzk2Il1dXQ=="
+            "bookingToken": "WyJDalJJVkROSmIzcGFZbWxHTWsxQlVqaGpXWGRDUnkwdExTMHRMUzB0TFhaMGMzSXhPRUZCUVVGQlIzTmxNSEZSUzJSSlVqWkJFaEZDVkRRNE1YeEZXVEUxTm54RldUTTVOaG9MQ0k3SUFoQUNHZ05GVlZJNEhIRHg0UUk9IixbWyJSSVgiLCIyMDI3LTAyLTA4IiwiUFJHIixudWxsLCJCVCIsIjQ4MSJdLFsiUFJHIiwiMjAyNy0wMi0wOSIsIkFVSCIsbnVsbCwiRVkiLCIxNTYiXSxbIkFVSCIsIjIwMjctMDItMTAiLCJDTUIiLG51bGwsIkVZIiwiMzk2Il1dXQ=="
           }
         },
         {
           "date": "2027-02-15",
           "cheapestFlight": {
-            "price": 421,
-            "totalDuration": 2075,
+            "price": 430,
+            "totalDuration": 1100,
             "stops": 2,
             "flights": [
               {
                 "airline": "Air Baltic",
                 "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/BT.png",
-                "flightNumber": "BT 481",
+                "flightNumber": "BT 603",
                 "departureAirport": {
                   "name": "Rīgas lidosta",
                   "id": "RIX",
-                  "time": "2027-02-15 12:45"
+                  "time": "2027-02-15 17:00"
                 },
                 "arrivalAirport": {
-                  "name": "Prāgas Vāclava Havela lidosta",
-                  "id": "PRG",
-                  "time": "2027-02-15 13:40"
+                  "name": "Briseles lidosta",
+                  "id": "BRU",
+                  "time": "2027-02-15 18:30"
                 },
-                "duration": 115,
+                "duration": 150,
                 "airplane": "Airbus A220-300 Passenger",
                 "travelClass": "Economy",
                 "legroom": "76 cm",
                 "extensions": [
                   "Average legroom (76 cm)",
                   "In-seat USB outlet",
-                  "Carbon emissions estimate: 107 kg"
+                  "Carbon emissions estimate: 206 kg"
                 ]
               },
               {
                 "airline": "Etihad",
                 "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/EY.png",
-                "flightNumber": "EY 156",
+                "flightNumber": "EY 56",
                 "departureAirport": {
-                  "name": "Prāgas Vāclava Havela lidosta",
-                  "id": "PRG",
-                  "time": "2027-02-16 10:20"
+                  "name": "Briseles lidosta",
+                  "id": "BRU",
+                  "time": "2027-02-15 20:35"
                 },
                 "arrivalAirport": {
                   "name": "Zayed International Airport",
                   "id": "AUH",
-                  "time": "2027-02-16 19:15"
+                  "time": "2027-02-16 06:30"
                 },
-                "duration": 355,
-                "airplane": "Boeing 787-10",
-                "travelClass": "Economy",
-                "legroom": "79 cm",
-                "extensions": [
-                  "Average legroom (79 cm)",
-                  "Wi-Fi for a fee",
-                  "In-seat power & USB outlets",
-                  "On-demand video",
-                  "Carbon emissions estimate: 257 kg"
-                ]
-              },
-              {
-                "airline": "Etihad",
-                "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/EY.png",
-                "flightNumber": "EY 394",
-                "departureAirport": {
-                  "name": "Zayed International Airport",
-                  "id": "AUH",
-                  "time": "2027-02-16 20:50"
-                },
-                "arrivalAirport": {
-                  "name": "Bandaranaikes starptautiskā lidosta",
-                  "id": "CMB",
-                  "time": "2027-02-17 02:50"
-                },
-                "duration": 270,
-                "airplane": "Airbus A320neo",
+                "duration": 415,
+                "airplane": "Airbus A321neo",
                 "travelClass": "Economy",
                 "legroom": "76 cm",
                 "extensions": [
                   "Average legroom (76 cm)",
+                  "Wi-Fi for a fee",
                   "In-seat USB outlet",
-                  "Stream media to your device",
-                  "Carbon emissions estimate: 236 kg"
+                  "On-demand video",
+                  "Carbon emissions estimate: 468 kg"
                 ],
                 "overnight": true
+              },
+              {
+                "airline": "Etihad",
+                "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/EY.png",
+                "flightNumber": "EY 390",
+                "departureAirport": {
+                  "name": "Zayed International Airport",
+                  "id": "AUH",
+                  "time": "2027-02-16 08:55"
+                },
+                "arrivalAirport": {
+                  "name": "Bandaranaikes starptautiskā lidosta",
+                  "id": "CMB",
+                  "time": "2027-02-16 14:50"
+                },
+                "duration": 265,
+                "airplane": "Airbus A321",
+                "travelClass": "Economy",
+                "legroom": "76 cm",
+                "extensions": [
+                  "Average legroom (76 cm)",
+                  "Wi-Fi for a fee",
+                  "In-seat USB outlet",
+                  "Stream media to your device",
+                  "Carbon emissions estimate: 332 kg"
+                ]
               }
             ],
             "layovers": [
               {
-                "name": "Prāgas Vāclava Havela lidosta",
-                "id": "PRG",
-                "duration": 1240
+                "name": "Briseles lidosta",
+                "id": "BRU",
+                "duration": 125
               },
               {
                 "name": "Zayed International Airport",
                 "id": "AUH",
-                "duration": 95
+                "duration": 145
               }
             ],
             "carbonEmissions": {
-              "this_flight": 602000,
-              "typical_for_this_route": 607000,
-              "difference_percent": -1
+              "this_flight": 1007000,
+              "typical_for_this_route": 701000,
+              "difference_percent": 44
             },
-            "bookingToken": "WyJDalJJWmpsYWNEWXpSVFJRTTNkQlNrczJkRkZDUnkwdExTMHRMUzB0ZVdsaVpYSXpPVUZCUVVGQlIzTldVMUozUlZKTFVGTkJFaEZDVkRRNE1YeEZXVEUxTm54RldUTTVOQm9MQ0s3SUFoQUNHZ05GVlZJNEhIREs0d0k9IixbWyJSSVgiLCIyMDI3LTAyLTE1IiwiUFJHIixudWxsLCJCVCIsIjQ4MSJdLFsiUFJHIiwiMjAyNy0wMi0xNiIsIkFVSCIsbnVsbCwiRVkiLCIxNTYiXSxbIkFVSCIsIjIwMjctMDItMTYiLCJDTUIiLG51bGwsIkVZIiwiMzk0Il1dXQ=="
+            "bookingToken": "WyJDalJJZVVsUlkzWllWVmRvUVVsQlVXOUNXRkZDUnkwdExTMHRMUzB0TFc5clltaHVOMEZCUVVGQlIzTmxNSEYzU1hWM1ZVdEJFaEJDVkRZd00zeEZXVFUyZkVWWk16a3dHZ3NJNWM4Q0VBSWFBMFZWVWpnY2NKWHFBZz09IixbWyJSSVgiLCIyMDI3LTAyLTE1IiwiQlJVIixudWxsLCJCVCIsIjYwMyJdLFsiQlJVIiwiMjAyNy0wMi0xNSIsIkFVSCIsbnVsbCwiRVkiLCI1NiJdLFsiQVVIIiwiMjAyNy0wMi0xNiIsIkNNQiIsbnVsbCwiRVkiLCIzOTAiXV1d"
           }
         },
         {
           "date": "2027-02-22",
           "cheapestFlight": {
-            "price": 421,
-            "totalDuration": 2395,
+            "price": 433,
+            "totalDuration": 1425,
             "stops": 2,
             "flights": [
               {
                 "airline": "Air Baltic",
                 "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/BT.png",
-                "flightNumber": "BT 481",
+                "flightNumber": "BT 619",
                 "departureAirport": {
                   "name": "Rīgas lidosta",
                   "id": "RIX",
-                  "time": "2027-02-22 12:45"
+                  "time": "2027-02-22 17:00"
                 },
                 "arrivalAirport": {
-                  "name": "Prāgas Vāclava Havela lidosta",
-                  "id": "PRG",
-                  "time": "2027-02-22 13:40"
+                  "name": "Shiphola",
+                  "id": "AMS",
+                  "time": "2027-02-22 18:25"
                 },
-                "duration": 115,
+                "duration": 145,
                 "airplane": "Airbus A220-300 Passenger",
                 "travelClass": "Economy",
                 "legroom": "76 cm",
                 "extensions": [
                   "Average legroom (76 cm)",
                   "In-seat USB outlet",
-                  "Carbon emissions estimate: 107 kg"
+                  "Carbon emissions estimate: 194 kg"
                 ]
               },
               {
                 "airline": "Etihad",
                 "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/EY.png",
-                "flightNumber": "EY 156",
+                "flightNumber": "EY 42",
                 "departureAirport": {
-                  "name": "Prāgas Vāclava Havela lidosta",
-                  "id": "PRG",
-                  "time": "2027-02-23 10:20"
+                  "name": "Shiphola",
+                  "id": "AMS",
+                  "time": "2027-02-22 21:20"
                 },
                 "arrivalAirport": {
                   "name": "Zayed International Airport",
                   "id": "AUH",
-                  "time": "2027-02-23 19:15"
+                  "time": "2027-02-23 06:50"
                 },
-                "duration": 355,
-                "airplane": "Boeing 787-10",
+                "duration": 390,
+                "airplane": "Boeing 787",
                 "travelClass": "Economy",
                 "legroom": "79 cm",
                 "extensions": [
@@ -1223,54 +1144,55 @@
                   "Wi-Fi for a fee",
                   "In-seat power & USB outlets",
                   "On-demand video",
-                  "Carbon emissions estimate: 257 kg"
-                ]
+                  "Carbon emissions estimate: 296 kg"
+                ],
+                "overnight": true
               },
               {
                 "airline": "Etihad",
                 "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/EY.png",
-                "flightNumber": "EY 392",
+                "flightNumber": "EY 396",
                 "departureAirport": {
                   "name": "Zayed International Airport",
                   "id": "AUH",
-                  "time": "2027-02-24 02:15"
+                  "time": "2027-02-23 14:15"
                 },
                 "arrivalAirport": {
                   "name": "Bandaranaikes starptautiskā lidosta",
                   "id": "CMB",
-                  "time": "2027-02-24 08:10"
+                  "time": "2027-02-23 20:15"
                 },
-                "duration": 265,
-                "airplane": "Airbus A320neo",
+                "duration": 270,
+                "airplane": "Airbus A321",
                 "travelClass": "Economy",
                 "legroom": "76 cm",
                 "extensions": [
                   "Average legroom (76 cm)",
+                  "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "Stream media to your device",
-                  "Carbon emissions estimate: 236 kg"
-                ],
-                "overnight": true
+                  "Carbon emissions estimate: 332 kg"
+                ]
               }
             ],
             "layovers": [
               {
-                "name": "Prāgas Vāclava Havela lidosta",
-                "id": "PRG",
-                "duration": 1240
+                "name": "Shiphola",
+                "id": "AMS",
+                "duration": 175
               },
               {
                 "name": "Zayed International Airport",
                 "id": "AUH",
-                "duration": 420
+                "duration": 445
               }
             ],
             "carbonEmissions": {
-              "this_flight": 602000,
-              "typical_for_this_route": 607000,
-              "difference_percent": -1
+              "this_flight": 823000,
+              "typical_for_this_route": 701000,
+              "difference_percent": 17
             },
-            "bookingToken": "WyJDalJJU1Mxa1VEWk9jV1poVmpoQlVFbHhVV2RDUnkwdExTMHRMUzF2YTNod01TMXVNa0ZCUVVGQlIzTldVMU56Ukc1RmEzZEJFaEZDVkRRNE1YeEZXVEUxTm54RldUTTVNaG9MQ0s3SUFoQUNHZ05GVlZJNEhIREs0d0k9IixbWyJSSVgiLCIyMDI3LTAyLTIyIiwiUFJHIixudWxsLCJCVCIsIjQ4MSJdLFsiUFJHIiwiMjAyNy0wMi0yMyIsIkFVSCIsbnVsbCwiRVkiLCIxNTYiXSxbIkFVSCIsIjIwMjctMDItMjQiLCJDTUIiLG51bGwsIkVZIiwiMzkyIl1dXQ=="
+            "bookingToken": "WyJDalJJYkVSalNIbzFVa2xCVlVsQlZVOTNibmRDUnkwdExTMHRMVzk1WjJveE5DMXVNa0ZCUVVGQlIzTmxNSEpOUldGa1FuTkJFaEJDVkRZeE9YeEZXVFF5ZkVWWk16azJHZ3NJK05FQ0VBSWFBMFZWVWpnY2NMN3NBZz09IixbWyJSSVgiLCIyMDI3LTAyLTIyIiwiQU1TIixudWxsLCJCVCIsIjYxOSJdLFsiQU1TIiwiMjAyNy0wMi0yMiIsIkFVSCIsbnVsbCwiRVkiLCI0MiJdLFsiQVVIIiwiMjAyNy0wMi0yMyIsIkNNQiIsbnVsbCwiRVkiLCIzOTYiXV1d"
           }
         }
       ]
@@ -1278,7 +1200,7 @@
     {
       "month": "2027-03",
       "label": "March 2027",
-      "averagePrice": 432,
+      "averagePrice": 431,
       "lowestPrice": 406,
       "dates": [
         {
@@ -1310,7 +1232,7 @@
                   "Average legroom (76 cm)",
                   "In-seat power & USB outlets",
                   "Stream media to your device",
-                  "Carbon emissions estimate: 60 kg"
+                  "Carbon emissions estimate: 76 kg"
                 ]
               },
               {
@@ -1336,7 +1258,7 @@
                   "Wi-Fi for a fee",
                   "In-seat power & USB outlets",
                   "On-demand video",
-                  "Carbon emissions estimate: 268 kg"
+                  "Carbon emissions estimate: 281 kg"
                 ]
               },
               {
@@ -1361,7 +1283,7 @@
                   "Average legroom (76 cm)",
                   "In-seat USB outlet",
                   "Stream media to your device",
-                  "Carbon emissions estimate: 241 kg"
+                  "Carbon emissions estimate: 266 kg"
                 ],
                 "overnight": true
               }
@@ -1379,11 +1301,11 @@
               }
             ],
             "carbonEmissions": {
-              "this_flight": 571000,
-              "typical_for_this_route": 607000,
-              "difference_percent": -6
+              "this_flight": 625000,
+              "typical_for_this_route": 701000,
+              "difference_percent": -11
             },
-            "bookingToken": "WyJDalJJWmxadlNVWXlPRk5pTlhOQlVFWkZhV2RDUnkwdExTMHRMUzB0TFMxdmVXaHNPRUZCUVVGQlIzTldVMU4zUTJWVlNrTkJFaEZNVHpjNE1ueEZXVEUyTUh4RldUTTVOQm9MQ0l5OUFoQUNHZ05GVlZJNEhIQ3gxd0k9IixbWyJSSVgiLCIyMDI3LTAzLTAxIiwiV0FXIixudWxsLCJMTyIsIjc4MiJdLFsiV0FXIiwiMjAyNy0wMy0wMiIsIkFVSCIsbnVsbCwiRVkiLCIxNjAiXSxbIkFVSCIsIjIwMjctMDMtMDIiLCJDTUIiLG51bGwsIkVZIiwiMzk0Il1dXQ=="
+            "bookingToken": "WyJDalJJVG5NemVXbFhTa2hpWkVGQlMxQmtaa0ZDUnkwdExTMHRMUzB0ZVdsaVozTXhNMEZCUVVGQlIzTmxNSEpSUmpWRE5qWkJFaEZNVHpjNE1ueEZXVEUyTUh4RldUTTVOQm9MQ09tOEFoQUNHZ05GVlZJNEhIRGExUUk9IixbWyJSSVgiLCIyMDI3LTAzLTAxIiwiV0FXIixudWxsLCJMTyIsIjc4MiJdLFsiV0FXIiwiMjAyNy0wMy0wMiIsIkFVSCIsbnVsbCwiRVkiLCIxNjAiXSxbIkFVSCIsIjIwMjctMDMtMDIiLCJDTUIiLG51bGwsIkVZIiwiMzk0Il1dXQ=="
           }
         },
         {
@@ -1414,7 +1336,7 @@
                 "extensions": [
                   "Below average legroom (74 cm)",
                   "In-seat power & USB outlets",
-                  "Carbon emissions estimate: 60 kg"
+                  "Carbon emissions estimate: 76 kg"
                 ]
               },
               {
@@ -1440,7 +1362,7 @@
                   "Wi-Fi for a fee",
                   "In-seat power & USB outlets",
                   "On-demand video",
-                  "Carbon emissions estimate: 252 kg"
+                  "Carbon emissions estimate: 273 kg"
                 ]
               },
               {
@@ -1465,7 +1387,7 @@
                   "Average legroom (76 cm)",
                   "In-seat USB outlet",
                   "Stream media to your device",
-                  "Carbon emissions estimate: 241 kg"
+                  "Carbon emissions estimate: 266 kg"
                 ],
                 "overnight": true
               }
@@ -1483,11 +1405,11 @@
               }
             ],
             "carbonEmissions": {
-              "this_flight": 554000,
-              "typical_for_this_route": 607000,
-              "difference_percent": -9
+              "this_flight": 617000,
+              "typical_for_this_route": 701000,
+              "difference_percent": -12
             },
-            "bookingToken": "WyJDalJJTVRKd1gxTnhkVlpOZVUxQlVFZHdXRUZDUnkwdExTMHRMUzB0TFMxdmEyVmxOVUZCUVVGQlIzTldVMU13Um5wbU1GZEJFaEZNVHpjNU5IeEZXVEUyTUh4RldUTTVOQm9MQ0l5OUFoQUNHZ05GVlZJNEhIQ3gxd0k9IixbWyJSSVgiLCIyMDI3LTAzLTA4IiwiV0FXIixudWxsLCJMTyIsIjc5NCJdLFsiV0FXIiwiMjAyNy0wMy0wOCIsIkFVSCIsbnVsbCwiRVkiLCIxNjAiXSxbIkFVSCIsIjIwMjctMDMtMDgiLCJDTUIiLG51bGwsIkVZIiwiMzk0Il1dXQ=="
+            "bookingToken": "WyJDalJJU0ZCemVtWjNjRFpqY0dOQlZERlFiR2RDUnkwdExTMHRMVzk1WTNReU5TMXVNVUZCUVVGQlIzTmxNSEpqU0haUFJqUkJFaEZNVHpjNU5IeEZXVEUyTUh4RldUTTVOQm9MQ09tOEFoQUNHZ05GVlZJNEhIRGExUUk9IixbWyJSSVgiLCIyMDI3LTAzLTA4IiwiV0FXIixudWxsLCJMTyIsIjc5NCJdLFsiV0FXIiwiMjAyNy0wMy0wOCIsIkFVSCIsbnVsbCwiRVkiLCIxNjAiXSxbIkFVSCIsIjIwMjctMDMtMDgiLCJDTUIiLG51bGwsIkVZIiwiMzk0Il1dXQ=="
           }
         },
         {
@@ -1517,7 +1439,7 @@
                 "legroom": "79 cm",
                 "extensions": [
                   "Average legroom (79 cm)",
-                  "Carbon emissions estimate: 80 kg"
+                  "Carbon emissions estimate: 98 kg"
                 ]
               },
               {
@@ -1543,7 +1465,7 @@
                   "Wi-Fi for a fee",
                   "In-seat power & USB outlets",
                   "On-demand video",
-                  "Carbon emissions estimate: 252 kg"
+                  "Carbon emissions estimate: 273 kg"
                 ]
               },
               {
@@ -1568,7 +1490,7 @@
                   "Average legroom (76 cm)",
                   "In-seat USB outlet",
                   "Stream media to your device",
-                  "Carbon emissions estimate: 241 kg"
+                  "Carbon emissions estimate: 266 kg"
                 ],
                 "overnight": true
               }
@@ -1586,11 +1508,11 @@
               }
             ],
             "carbonEmissions": {
-              "this_flight": 574000,
-              "typical_for_this_route": 607000,
-              "difference_percent": -5
+              "this_flight": 639000,
+              "typical_for_this_route": 701000,
+              "difference_percent": -9
             },
-            "bookingToken": "WyJDalJJUkhoR05YcEdXVGxzYTAxQlRsVkZWa0ZDUnkwdExTMHRMUzB0ZDJKeU1pMXVNa0ZCUVVGQlIzTldVMU0wU1U4MFVuRkJFaEZNVHpjNU5IeEZXVEUyTUh4RldUTTVOQm9MQ0l5OUFoQUNHZ05GVlZJNEhIQ3gxd0k9IixbWyJSSVgiLCIyMDI3LTAzLTE1IiwiV0FXIixudWxsLCJMTyIsIjc5NCJdLFsiV0FXIiwiMjAyNy0wMy0xNSIsIkFVSCIsbnVsbCwiRVkiLCIxNjAiXSxbIkFVSCIsIjIwMjctMDMtMTUiLCJDTUIiLG51bGwsIkVZIiwiMzk0Il1dXQ=="
+            "bookingToken": "WyJDalJJYkhOdVlVMXRja2c1VFZsQlRFOHpkMUZDUnkwdExTMHRMUzB0TFhsc2FYY3hOMEZCUVVGQlIzTmxNSEpyUWpCTVdGTkJFaEZNVHpjNU5IeEZXVEUyTUh4RldUTTVOQm9MQ09tOEFoQUNHZ05GVlZJNEhIRGExUUk9IixbWyJSSVgiLCIyMDI3LTAzLTE1IiwiV0FXIixudWxsLCJMTyIsIjc5NCJdLFsiV0FXIiwiMjAyNy0wMy0xNSIsIkFVSCIsbnVsbCwiRVkiLCIxNjAiXSxbIkFVSCIsIjIwMjctMDMtMTUiLCJDTUIiLG51bGwsIkVZIiwiMzk0Il1dXQ=="
           }
         },
         {
@@ -1623,7 +1545,7 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "On-demand video",
-                  "Carbon emissions estimate: 152 kg"
+                  "Carbon emissions estimate: 183 kg"
                 ]
               },
               {
@@ -1649,7 +1571,7 @@
                   "Wi-Fi for a fee",
                   "In-seat power & USB outlets",
                   "On-demand video",
-                  "Carbon emissions estimate: 404 kg"
+                  "Carbon emissions estimate: 484 kg"
                 ],
                 "overnight": true
               }
@@ -1662,60 +1584,60 @@
               }
             ],
             "carbonEmissions": {
-              "this_flight": 557000,
-              "typical_for_this_route": 607000,
-              "difference_percent": -8
+              "this_flight": 668000,
+              "typical_for_this_route": 701000,
+              "difference_percent": -5
             },
-            "bookingToken": "WyJDalJJVUcwMWRWZE1WSE4wTjBWQlNVcG1PRUZDUnkwdExTMHRMUzE1Ykd3eE5TMXVNa0ZCUVVGQlIzTldVMU00UmxCdk5WZEJFZ3hVU3pFM056WjhWRXMzTXpBYUN3aWdrQU1RQWhvRFJWVlNPQnh3dDdFRCIsW1siUklYIiwiMjAyNy0wMy0yMiIsIklTVCIsbnVsbCwiVEsiLCIxNzc2Il0sWyJJU1QiLCIyMDI3LTAzLTIzIiwiQ01CIixudWxsLCJUSyIsIjczMCJdXV0="
+            "bookingToken": "WyJDalJJWWxSb2FFZFRVSGRJU3pSQlVuWTVPRUZDUnkwdExTMHRMWFowYUdreE5TMXVNa0ZCUVVGQlIzTmxNSEpyVDNZMFdYVkJFZ3hVU3pFM056WjhWRXMzTXpBYUN3aWdrQU1RQWhvRFJWVlNPQnh3Mks4RCIsW1siUklYIiwiMjAyNy0wMy0yMiIsIklTVCIsbnVsbCwiVEsiLCIxNzc2Il0sWyJJU1QiLCIyMDI3LTAzLTIzIiwiQ01CIixudWxsLCJUSyIsIjczMCJdXV0="
           }
         },
         {
           "date": "2027-03-29",
           "cheapestFlight": {
-            "price": 430,
-            "totalDuration": 1050,
+            "price": 426,
+            "totalDuration": 1025,
             "stops": 2,
             "flights": [
               {
                 "airline": "Air Baltic",
                 "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/BT.png",
-                "flightNumber": "BT 691",
+                "flightNumber": "BT 271",
                 "departureAirport": {
                   "name": "Rīgas lidosta",
                   "id": "RIX",
-                  "time": "2027-03-29 07:00"
+                  "time": "2027-03-29 07:25"
                 },
                 "arrivalAirport": {
-                  "name": "Šarla de Golla lidosta",
-                  "id": "CDG",
-                  "time": "2027-03-29 08:50"
+                  "name": "Vīnes starptautiskā lidosta",
+                  "id": "VIE",
+                  "time": "2027-03-29 08:25"
                 },
-                "duration": 170,
+                "duration": 120,
                 "airplane": "Airbus A220-300 Passenger",
                 "travelClass": "Economy",
                 "legroom": "76 cm",
                 "extensions": [
                   "Average legroom (76 cm)",
                   "In-seat USB outlet",
-                  "Carbon emissions estimate: 164 kg"
+                  "Carbon emissions estimate: 162 kg"
                 ]
               },
               {
                 "airline": "Etihad",
                 "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/EY.png",
-                "flightNumber": "EY 32",
+                "flightNumber": "EY 154",
                 "departureAirport": {
-                  "name": "Šarla de Golla lidosta",
-                  "id": "CDG",
-                  "time": "2027-03-29 10:40"
+                  "name": "Vīnes starptautiskā lidosta",
+                  "id": "VIE",
+                  "time": "2027-03-29 11:55"
                 },
                 "arrivalAirport": {
                   "name": "Zayed International Airport",
                   "id": "AUH",
-                  "time": "2027-03-29 19:35"
+                  "time": "2027-03-29 19:25"
                 },
-                "duration": 415,
-                "airplane": "Airbus A380",
+                "duration": 330,
+                "airplane": "Boeing 787",
                 "travelClass": "Economy",
                 "legroom": "79 cm",
                 "extensions": [
@@ -1723,7 +1645,7 @@
                   "Wi-Fi for a fee",
                   "In-seat power & USB outlets",
                   "On-demand video",
-                  "Carbon emissions estimate: 389 kg"
+                  "Carbon emissions estimate: 291 kg"
                 ]
               },
               {
@@ -1749,29 +1671,29 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "Stream media to your device",
-                  "Carbon emissions estimate: 286 kg"
+                  "Carbon emissions estimate: 339 kg"
                 ],
                 "overnight": true
               }
             ],
             "layovers": [
               {
-                "name": "Šarla de Golla lidosta",
-                "id": "CDG",
-                "duration": 110
+                "name": "Vīnes starptautiskā lidosta",
+                "id": "VIE",
+                "duration": 210
               },
               {
                 "name": "Zayed International Airport",
                 "id": "AUH",
-                "duration": 75
+                "duration": 85
               }
             ],
             "carbonEmissions": {
-              "this_flight": 841000,
-              "typical_for_this_route": 607000,
-              "difference_percent": 39
+              "this_flight": 793000,
+              "typical_for_this_route": 701000,
+              "difference_percent": 13
             },
-            "bookingToken": "WyJDalJJWkZWTVZYcGtTblpZVTBsQlQxWkVjRUZDUnkwdExTMHRMWFowYlhveU5pMXVNVUZCUVVGQlIzTldVMVJGUTJadFV6SkJFaEJDVkRZNU1YeEZXVE15ZkVWWk16azBHZ3NJNnM4Q0VBSWFBMFZWVWpnY2NOYnJBZz09IixbWyJSSVgiLCIyMDI3LTAzLTI5IiwiQ0RHIixudWxsLCJCVCIsIjY5MSJdLFsiQ0RHIiwiMjAyNy0wMy0yOSIsIkFVSCIsbnVsbCwiRVkiLCIzMiJdLFsiQVVIIiwiMjAyNy0wMy0yOSIsIkNNQiIsbnVsbCwiRVkiLCIzOTQiXV1d"
+            "bookingToken": "WyJDalJJZURsTFgySXpUWGhXTURSQlMwOXlTVkZDUnkwdExTMHRMUzB0TFhsc1pHa3lORUZCUVVGQlIzTmxNSEkwUjJKcFkwdEJFaEZDVkRJM01YeEZXVEUxTkh4RldUTTVOQm9MQ01MTUFoQUNHZ05GVlZJNEhIRFI1Z0k9IixbWyJSSVgiLCIyMDI3LTAzLTI5IiwiVklFIixudWxsLCJCVCIsIjI3MSJdLFsiVklFIiwiMjAyNy0wMy0yOSIsIkFVSCIsbnVsbCwiRVkiLCIxNTQiXSxbIkFVSCIsIjIwMjctMDMtMjkiLCJDTUIiLG51bGwsIkVZIiwiMzk0Il1dXQ=="
           }
         }
       ]
@@ -1810,7 +1732,7 @@
                 "extensions": [
                   "Below average legroom (74 cm)",
                   "In-seat power outlet",
-                  "Carbon emissions estimate: 71 kg"
+                  "Carbon emissions estimate: 88 kg"
                 ]
               },
               {
@@ -1836,7 +1758,7 @@
                   "Wi-Fi for a fee",
                   "In-seat power & USB outlets",
                   "On-demand video",
-                  "Carbon emissions estimate: 262 kg"
+                  "Carbon emissions estimate: 278 kg"
                 ]
               },
               {
@@ -1862,7 +1784,7 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "Stream media to your device",
-                  "Carbon emissions estimate: 292 kg"
+                  "Carbon emissions estimate: 345 kg"
                 ],
                 "overnight": true
               }
@@ -1880,11 +1802,11 @@
               }
             ],
             "carbonEmissions": {
-              "this_flight": 625000,
-              "typical_for_this_route": 607000,
-              "difference_percent": 3
+              "this_flight": 712000,
+              "typical_for_this_route": 701000,
+              "difference_percent": 2
             },
-            "bookingToken": "WyJDalJJYkV0MU9IVllXRkpZZVRoQlRISmpja0ZDUnkwdExTMHRMUzB0TFhscFltZDZNVUZCUVVGQlIzTldVMVJaUTJsUFNrTkJFaEZNVHpjNU5IeEZXVEUyTUh4RldUTTVOQm9MQ0l5OUFoQUNHZ05GVlZJNEhIQ3gxd0k9IixbWyJSSVgiLCIyMDI3LTA0LTA1IiwiV0FXIixudWxsLCJMTyIsIjc5NCJdLFsiV0FXIiwiMjAyNy0wNC0wNSIsIkFVSCIsbnVsbCwiRVkiLCIxNjAiXSxbIkFVSCIsIjIwMjctMDQtMDUiLCJDTUIiLG51bGwsIkVZIiwiMzk0Il1dXQ=="
+            "bookingToken": "WyJDalJJVVMxMGJ6UlFkREo1VGxsQlVsQTVkR2RDUnkwdExTMHRMUzB0TFhaMGRta3lORUZCUVVGQlIzTmxNSE5CU0ZGYVgwTkJFaEZNVHpjNU5IeEZXVEUyTUh4RldUTTVOQm9MQ09tOEFoQUNHZ05GVlZJNEhIRGExUUk9IixbWyJSSVgiLCIyMDI3LTA0LTA1IiwiV0FXIixudWxsLCJMTyIsIjc5NCJdLFsiV0FXIiwiMjAyNy0wNC0wNSIsIkFVSCIsbnVsbCwiRVkiLCIxNjAiXSxbIkFVSCIsIjIwMjctMDQtMDUiLCJDTUIiLG51bGwsIkVZIiwiMzk0Il1dXQ=="
           }
         },
         {
@@ -1915,7 +1837,7 @@
                 "extensions": [
                   "Below average legroom (74 cm)",
                   "In-seat power outlet",
-                  "Carbon emissions estimate: 71 kg"
+                  "Carbon emissions estimate: 88 kg"
                 ]
               },
               {
@@ -1941,7 +1863,7 @@
                   "Wi-Fi for a fee",
                   "In-seat power & USB outlets",
                   "On-demand video",
-                  "Carbon emissions estimate: 262 kg"
+                  "Carbon emissions estimate: 278 kg"
                 ]
               },
               {
@@ -1967,7 +1889,7 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "Stream media to your device",
-                  "Carbon emissions estimate: 292 kg"
+                  "Carbon emissions estimate: 345 kg"
                 ],
                 "overnight": true
               }
@@ -1985,11 +1907,11 @@
               }
             ],
             "carbonEmissions": {
-              "this_flight": 625000,
-              "typical_for_this_route": 607000,
-              "difference_percent": 3
+              "this_flight": 712000,
+              "typical_for_this_route": 701000,
+              "difference_percent": 2
             },
-            "bookingToken": "WyJDalJJVERWVVpFNVdiVUUxV2sxQlRITklkMmRDUnkwdExTMHRMUzB0TFhscFltTnVOa0ZCUVVGQlIzTldVMVJqUTNJeFgwZEJFaEZNVHpjNU5IeEZXVEUyTUh4RldUTTVOQm9MQ0l5OUFoQUNHZ05GVlZJNEhIQ3gxd0k9IixbWyJSSVgiLCIyMDI3LTA0LTEyIiwiV0FXIixudWxsLCJMTyIsIjc5NCJdLFsiV0FXIiwiMjAyNy0wNC0xMiIsIkFVSCIsbnVsbCwiRVkiLCIxNjAiXSxbIkFVSCIsIjIwMjctMDQtMTIiLCJDTUIiLG51bGwsIkVZIiwiMzk0Il1dXQ=="
+            "bookingToken": "WyJDalJJTVhSM1MyVlpXSGhMZVZsQlUwcHRTR2RDUnkwdExTMHRMWFozWVdreU15MXVNVUZCUVVGQlIzTmxNSE5GVGtNeWRXRkJFaEZNVHpjNU5IeEZXVEUyTUh4RldUTTVOQm9MQ09tOEFoQUNHZ05GVlZJNEhIRGExUUk9IixbWyJSSVgiLCIyMDI3LTA0LTEyIiwiV0FXIixudWxsLCJMTyIsIjc5NCJdLFsiV0FXIiwiMjAyNy0wNC0xMiIsIkFVSCIsbnVsbCwiRVkiLCIxNjAiXSxbIkFVSCIsIjIwMjctMDQtMTIiLCJDTUIiLG51bGwsIkVZIiwiMzk0Il1dXQ=="
           }
         },
         {
@@ -2020,7 +1942,7 @@
                 "extensions": [
                   "Below average legroom (74 cm)",
                   "In-seat power outlet",
-                  "Carbon emissions estimate: 71 kg"
+                  "Carbon emissions estimate: 88 kg"
                 ]
               },
               {
@@ -2046,7 +1968,7 @@
                   "Wi-Fi for a fee",
                   "In-seat power & USB outlets",
                   "On-demand video",
-                  "Carbon emissions estimate: 262 kg"
+                  "Carbon emissions estimate: 278 kg"
                 ]
               },
               {
@@ -2072,7 +1994,7 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "Stream media to your device",
-                  "Carbon emissions estimate: 292 kg"
+                  "Carbon emissions estimate: 345 kg"
                 ],
                 "overnight": true
               }
@@ -2090,11 +2012,11 @@
               }
             ],
             "carbonEmissions": {
-              "this_flight": 625000,
-              "typical_for_this_route": 607000,
-              "difference_percent": 3
+              "this_flight": 712000,
+              "typical_for_this_route": 701000,
+              "difference_percent": 2
             },
-            "bookingToken": "WyJDalJJWjJGdWNFTlBVRVk0ZEc5QlN6Rm1jWGRDUnkwdExTMHRMUzB0TFMxNWJHeHhPRUZCUVVGQlIzTldVMVIzUlVkSWQyTkJFaEZNVHpjNE1ueEZXVEUyTUh4RldUTTVOQm9MQ0l5OUFoQUNHZ05GVlZJNEhIQ3gxd0k9IixbWyJSSVgiLCIyMDI3LTA0LTE5IiwiV0FXIixudWxsLCJMTyIsIjc4MiJdLFsiV0FXIiwiMjAyNy0wNC0yMCIsIkFVSCIsbnVsbCwiRVkiLCIxNjAiXSxbIkFVSCIsIjIwMjctMDQtMjAiLCJDTUIiLG51bGwsIkVZIiwiMzk0Il1dXQ=="
+            "bookingToken": "WyJDalJJVjNwcU1rWk9kamhFYTAxQlV6VlRZWGRDUnkwdExTMHRMUzEyZDNkc01TMXVNVUZCUVVGQlIzTmxNSE5uUVdKVllXTkJFaEZNVHpjNE1ueEZXVEUyTUh4RldUTTVOQm9MQ09tOEFoQUNHZ05GVlZJNEhIRGExUUk9IixbWyJSSVgiLCIyMDI3LTA0LTE5IiwiV0FXIixudWxsLCJMTyIsIjc4MiJdLFsiV0FXIiwiMjAyNy0wNC0yMCIsIkFVSCIsbnVsbCwiRVkiLCIxNjAiXSxbIkFVSCIsIjIwMjctMDQtMjAiLCJDTUIiLG51bGwsIkVZIiwiMzk0Il1dXQ=="
           }
         },
         {
@@ -2125,7 +2047,7 @@
                 "extensions": [
                   "Below average legroom (74 cm)",
                   "In-seat power outlet",
-                  "Carbon emissions estimate: 71 kg"
+                  "Carbon emissions estimate: 88 kg"
                 ]
               },
               {
@@ -2151,7 +2073,7 @@
                   "Wi-Fi for a fee",
                   "In-seat power & USB outlets",
                   "On-demand video",
-                  "Carbon emissions estimate: 262 kg"
+                  "Carbon emissions estimate: 278 kg"
                 ]
               },
               {
@@ -2177,7 +2099,7 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "Stream media to your device",
-                  "Carbon emissions estimate: 292 kg"
+                  "Carbon emissions estimate: 345 kg"
                 ],
                 "overnight": true
               }
@@ -2195,11 +2117,11 @@
               }
             ],
             "carbonEmissions": {
-              "this_flight": 625000,
-              "typical_for_this_route": 607000,
-              "difference_percent": 3
+              "this_flight": 712000,
+              "typical_for_this_route": 701000,
+              "difference_percent": 2
             },
-            "bookingToken": "WyJDalJJV1VwalpucHNZVVpYU1d0QlVWQlFNWGRDUnkwdExTMHRMUzB0TFhaM2VXc3pOMEZCUVVGQlIzTldVMVIzVDNacFYydEJFaEZNVHpjNU5IeEZXVEUyTUh4RldUTTVOQm9MQ0l5OUFoQUNHZ05GVlZJNEhIQ3gxd0k9IixbWyJSSVgiLCIyMDI3LTA0LTI2IiwiV0FXIixudWxsLCJMTyIsIjc5NCJdLFsiV0FXIiwiMjAyNy0wNC0yNiIsIkFVSCIsbnVsbCwiRVkiLCIxNjAiXSxbIkFVSCIsIjIwMjctMDQtMjYiLCJDTUIiLG51bGwsIkVZIiwiMzk0Il1dXQ=="
+            "bookingToken": "WyJDalJJTVhSM1MyVlpXSGhMZVZsQlUwcHVZbEZDUnkwdExTMHRMWFozWVdreU15MXVNVUZCUVVGQlIzTmxNSE5uUzBsV01XVkJFaEZNVHpjNU5IeEZXVEUyTUh4RldUTTVOQm9MQ09tOEFoQUNHZ05GVlZJNEhIRGExUUk9IixbWyJSSVgiLCIyMDI3LTA0LTI2IiwiV0FXIixudWxsLCJMTyIsIjc5NCJdLFsiV0FXIiwiMjAyNy0wNC0yNiIsIkFVSCIsbnVsbCwiRVkiLCIxNjAiXSxbIkFVSCIsIjIwMjctMDQtMjYiLCJDTUIiLG51bGwsIkVZIiwiMzk0Il1dXQ=="
           }
         }
       ]
@@ -2238,7 +2160,7 @@
                 "extensions": [
                   "Below average legroom (74 cm)",
                   "In-seat power outlet",
-                  "Carbon emissions estimate: 71 kg"
+                  "Carbon emissions estimate: 88 kg"
                 ]
               },
               {
@@ -2264,7 +2186,7 @@
                   "Wi-Fi for a fee",
                   "In-seat power & USB outlets",
                   "On-demand video",
-                  "Carbon emissions estimate: 252 kg"
+                  "Carbon emissions estimate: 274 kg"
                 ]
               },
               {
@@ -2290,7 +2212,7 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "Stream media to your device",
-                  "Carbon emissions estimate: 287 kg"
+                  "Carbon emissions estimate: 339 kg"
                 ],
                 "overnight": true
               }
@@ -2308,11 +2230,11 @@
               }
             ],
             "carbonEmissions": {
-              "this_flight": 611000,
-              "typical_for_this_route": 607000,
-              "difference_percent": 1
+              "this_flight": 702000,
+              "typical_for_this_route": 701000,
+              "difference_percent": 0
             },
-            "bookingToken": "WyJDalJJU1VKUGJHd3dPVlp3VGpoQlQwcEpNbWRDUnkwdExTMHRMUzB0TFc5clltdDROVUZCUVVGQlIzTldVMVEwUWxOR2NWbEJFaEZNVHpjNU5IeEZXVEUyTUh4RldUTTVOQm9MQ0l5OUFoQUNHZ05GVlZJNEhIQ3gxd0k9IixbWyJSSVgiLCIyMDI3LTA1LTAzIiwiV0FXIixudWxsLCJMTyIsIjc5NCJdLFsiV0FXIiwiMjAyNy0wNS0wMyIsIkFVSCIsbnVsbCwiRVkiLCIxNjAiXSxbIkFVSCIsIjIwMjctMDUtMDMiLCJDTUIiLG51bGwsIkVZIiwiMzk0Il1dXQ=="
+            "bookingToken": "WyJDalJJYkVSalNIbzFVa2xCVlVsQlZVOHpVRkZDUnkwdExTMHRMVzk1WjJveE5DMXVNa0ZCUVVGQlIzTmxNSE5yU2tZMFJGTkJFaEZNVHpjNU5IeEZXVEUyTUh4RldUTTVOQm9MQ09tOEFoQUNHZ05GVlZJNEhIRGExUUk9IixbWyJSSVgiLCIyMDI3LTA1LTAzIiwiV0FXIixudWxsLCJMTyIsIjc5NCJdLFsiV0FXIiwiMjAyNy0wNS0wMyIsIkFVSCIsbnVsbCwiRVkiLCIxNjAiXSxbIkFVSCIsIjIwMjctMDUtMDMiLCJDTUIiLG51bGwsIkVZIiwiMzk0Il1dXQ=="
           }
         },
         {
@@ -2343,7 +2265,7 @@
                 "extensions": [
                   "Below average legroom (74 cm)",
                   "In-seat power outlet",
-                  "Carbon emissions estimate: 71 kg"
+                  "Carbon emissions estimate: 88 kg"
                 ]
               },
               {
@@ -2369,7 +2291,7 @@
                   "Wi-Fi for a fee",
                   "In-seat power & USB outlets",
                   "On-demand video",
-                  "Carbon emissions estimate: 257 kg"
+                  "Carbon emissions estimate: 274 kg"
                 ]
               },
               {
@@ -2395,7 +2317,7 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "Stream media to your device",
-                  "Carbon emissions estimate: 287 kg"
+                  "Carbon emissions estimate: 339 kg"
                 ],
                 "overnight": true
               }
@@ -2413,11 +2335,11 @@
               }
             ],
             "carbonEmissions": {
-              "this_flight": 617000,
-              "typical_for_this_route": 607000,
-              "difference_percent": 2
+              "this_flight": 702000,
+              "typical_for_this_route": 701000,
+              "difference_percent": 0
             },
-            "bookingToken": "WyJDalJJVkRjMmVIYzJlakZXVWxWQlMyOXJjV2RDUnkwdExTMHRMUzB0TFhscFltSjNNMEZCUVVGQlIzTldVMVE0UkRBNGEzbEJFaEZNVHpjNU5IeEZXVEUyTUh4RldUTTVOQm9MQ0l5OUFoQUNHZ05GVlZJNEhIQ3gxd0k9IixbWyJSSVgiLCIyMDI3LTA1LTEwIiwiV0FXIixudWxsLCJMTyIsIjc5NCJdLFsiV0FXIiwiMjAyNy0wNS0xMCIsIkFVSCIsbnVsbCwiRVkiLCIxNjAiXSxbIkFVSCIsIjIwMjctMDUtMTAiLCJDTUIiLG51bGwsIkVZIiwiMzk0Il1dXQ=="
+            "bookingToken": "WyJDalJJYjB0VVoyMUZhamxTTlVsQldHWTNja0ZDUnkwdExTMHRMUzB0TFc5cmNHSXpORUZCUVVGQlIzTmxNSFJGUkY5dFNqUkJFaEZNVHpjNU5IeEZXVEUyTUh4RldUTTVOQm9MQ09tOEFoQUNHZ05GVlZJNEhIRGExUUk9IixbWyJSSVgiLCIyMDI3LTA1LTEwIiwiV0FXIixudWxsLCJMTyIsIjc5NCJdLFsiV0FXIiwiMjAyNy0wNS0xMCIsIkFVSCIsbnVsbCwiRVkiLCIxNjAiXSxbIkFVSCIsIjIwMjctMDUtMTAiLCJDTUIiLG51bGwsIkVZIiwiMzk0Il1dXQ=="
           }
         },
         {
@@ -2448,7 +2370,7 @@
                 "extensions": [
                   "Average legroom (76 cm)",
                   "In-seat USB outlet",
-                  "Carbon emissions estimate: 82 kg"
+                  "Carbon emissions estimate: 113 kg"
                 ]
               },
               {
@@ -2474,7 +2396,7 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "On-demand video",
-                  "Carbon emissions estimate: 415 kg"
+                  "Carbon emissions estimate: 458 kg"
                 ]
               },
               {
@@ -2500,7 +2422,7 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "Stream media to your device",
-                  "Carbon emissions estimate: 287 kg"
+                  "Carbon emissions estimate: 339 kg"
                 ],
                 "overnight": true
               }
@@ -2518,11 +2440,11 @@
               }
             ],
             "carbonEmissions": {
-              "this_flight": 786000,
-              "typical_for_this_route": 607000,
-              "difference_percent": 29
+              "this_flight": 911000,
+              "typical_for_this_route": 701000,
+              "difference_percent": 30
             },
-            "bookingToken": "WyJDalJJVERWVVpFNVdiVUUxV2sxQlRITktYMEZDUnkwdExTMHRMUzB0TFhscFltTnVOa0ZCUVVGQlIzTldVMVZGUlZsNlFXbEJFaEZDVkRFek1YeEZXVEUzT0h4RldUTTVNaG9MQ0tIRkFoQUNHZ05GVlZJNEhIQ2M0QUk9IixbWyJSSVgiLCIyMDI3LTA1LTE3IiwiQ1BIIixudWxsLCJCVCIsIjEzMSJdLFsiQ1BIIiwiMjAyNy0wNS0xNyIsIkFVSCIsbnVsbCwiRVkiLCIxNzgiXSxbIkFVSCIsIjIwMjctMDUtMTgiLCJDTUIiLG51bGwsIkVZIiwiMzkyIl1dXQ=="
+            "bookingToken": "WyJDalJJWTNsM1YxSnVTM2RYYW10QlRYcEZTbWRDUnkwdExTMHRMUzB0TFhCbVltTnlOMEZCUVVGQlIzTmxNSFJyUkRaUlZ6UkJFaEZDVkRFek1YeEZXVEUzT0h4RldUTTVNaG9MQ0luRkFoQUNHZ05GVlZJNEhIRE4zZ0k9IixbWyJSSVgiLCIyMDI3LTA1LTE3IiwiQ1BIIixudWxsLCJCVCIsIjEzMSJdLFsiQ1BIIiwiMjAyNy0wNS0xNyIsIkFVSCIsbnVsbCwiRVkiLCIxNzgiXSxbIkFVSCIsIjIwMjctMDUtMTgiLCJDTUIiLG51bGwsIkVZIiwiMzkyIl1dXQ=="
           }
         },
         {
@@ -2553,7 +2475,7 @@
                 "extensions": [
                   "Below average legroom (74 cm)",
                   "In-seat power outlet",
-                  "Carbon emissions estimate: 71 kg"
+                  "Carbon emissions estimate: 88 kg"
                 ]
               },
               {
@@ -2579,7 +2501,7 @@
                   "Wi-Fi for a fee",
                   "In-seat power & USB outlets",
                   "On-demand video",
-                  "Carbon emissions estimate: 257 kg"
+                  "Carbon emissions estimate: 274 kg"
                 ]
               },
               {
@@ -2605,7 +2527,7 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "Stream media to your device",
-                  "Carbon emissions estimate: 287 kg"
+                  "Carbon emissions estimate: 339 kg"
                 ],
                 "overnight": true
               }
@@ -2623,11 +2545,11 @@
               }
             ],
             "carbonEmissions": {
-              "this_flight": 617000,
-              "typical_for_this_route": 607000,
-              "difference_percent": 2
+              "this_flight": 702000,
+              "typical_for_this_route": 701000,
+              "difference_percent": 0
             },
-            "bookingToken": "WyJDalJJUWtNMGVHNXZabkp1TmxWQlQySk9VMEZDUnkwdExTMHRMUzB0TFhaM1pHZ3hNa0ZCUVVGQlIzTldVMVZKUWpSa2VIbEJFaEZNVHpjNU5IeEZXVEUyTUh4RldUTTVOQm9MQ0l5OUFoQUNHZ05GVlZJNEhIQ3gxd0k9IixbWyJSSVgiLCIyMDI3LTA1LTI0IiwiV0FXIixudWxsLCJMTyIsIjc5NCJdLFsiV0FXIiwiMjAyNy0wNS0yNCIsIkFVSCIsbnVsbCwiRVkiLCIxNjAiXSxbIkFVSCIsIjIwMjctMDUtMjQiLCJDTUIiLG51bGwsIkVZIiwiMzk0Il1dXQ=="
+            "bookingToken": "WyJDalJJYkdaWlpuTklWV0pOYUVGQlZIWjZkV2RDUnkwdExTMHRMVzk1WjJFeE9TMXVNVUZCUVVGQlIzTmxNSFZSUjNFd2JIVkJFaEZNVHpjNU5IeEZXVEUyTUh4RldUTTVOQm9MQ09tOEFoQUNHZ05GVlZJNEhIRGExUUk9IixbWyJSSVgiLCIyMDI3LTA1LTI0IiwiV0FXIixudWxsLCJMTyIsIjc5NCJdLFsiV0FXIiwiMjAyNy0wNS0yNCIsIkFVSCIsbnVsbCwiRVkiLCIxNjAiXSxbIkFVSCIsIjIwMjctMDUtMjQiLCJDTUIiLG51bGwsIkVZIiwiMzk0Il1dXQ=="
           }
         },
         {
@@ -2658,7 +2580,7 @@
                 "extensions": [
                   "Below average legroom (74 cm)",
                   "In-seat power outlet",
-                  "Carbon emissions estimate: 71 kg"
+                  "Carbon emissions estimate: 88 kg"
                 ]
               },
               {
@@ -2684,7 +2606,7 @@
                   "Wi-Fi for a fee",
                   "In-seat power & USB outlets",
                   "On-demand video",
-                  "Carbon emissions estimate: 257 kg"
+                  "Carbon emissions estimate: 274 kg"
                 ]
               },
               {
@@ -2710,7 +2632,7 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "Stream media to your device",
-                  "Carbon emissions estimate: 287 kg"
+                  "Carbon emissions estimate: 339 kg"
                 ],
                 "overnight": true
               }
@@ -2728,11 +2650,11 @@
               }
             ],
             "carbonEmissions": {
-              "this_flight": 617000,
-              "typical_for_this_route": 607000,
-              "difference_percent": 2
+              "this_flight": 702000,
+              "typical_for_this_route": 701000,
+              "difference_percent": 0
             },
-            "bookingToken": "WyJDalJJZUdNNFpYRnlOemhoYVdOQlRqSndRbmRDUnkwdExTMHRMUzB0ZG5SaVluRXlNMEZCUVVGQlIzTldVMVZOUVVkQ1ZVdEJFaEZNVHpjNU5IeEZXVEUyTUh4RldUTTVOQm9MQ0l5OUFoQUNHZ05GVlZJNEhIQ3gxd0k9IixbWyJSSVgiLCIyMDI3LTA1LTMxIiwiV0FXIixudWxsLCJMTyIsIjc5NCJdLFsiV0FXIiwiMjAyNy0wNS0zMSIsIkFVSCIsbnVsbCwiRVkiLCIxNjAiXSxbIkFVSCIsIjIwMjctMDUtMzEiLCJDTUIiLG51bGwsIkVZIiwiMzk0Il1dXQ=="
+            "bookingToken": "WyJDalJJVFhaamNqaHdOM0pzVm5kQlRWbHlTbmRDUnkwdExTMHRMUzB0Y0dwaVpXMHhNRUZCUVVGQlIzTmxNSFZWUWpnMVlVbEJFaEZNVHpjNU5IeEZXVEUyTUh4RldUTTVOQm9MQ09tOEFoQUNHZ05GVlZJNEhIRGExUUk9IixbWyJSSVgiLCIyMDI3LTA1LTMxIiwiV0FXIixudWxsLCJMTyIsIjc5NCJdLFsiV0FXIiwiMjAyNy0wNS0zMSIsIkFVSCIsbnVsbCwiRVkiLCIxNjAiXSxbIkFVSCIsIjIwMjctMDUtMzEiLCJDTUIiLG51bGwsIkVZIiwiMzk0Il1dXQ=="
           }
         }
       ]
@@ -2740,7 +2662,7 @@
     {
       "month": "2027-06",
       "label": "June 2027",
-      "averagePrice": 460,
+      "averagePrice": 433,
       "lowestPrice": 406,
       "dates": [
         {
@@ -2771,7 +2693,7 @@
                 "extensions": [
                   "Below average legroom (74 cm)",
                   "In-seat power outlet",
-                  "Carbon emissions estimate: 71 kg"
+                  "Carbon emissions estimate: 88 kg"
                 ]
               },
               {
@@ -2797,7 +2719,7 @@
                   "Wi-Fi for a fee",
                   "In-seat power & USB outlets",
                   "On-demand video",
-                  "Carbon emissions estimate: 252 kg"
+                  "Carbon emissions estimate: 268 kg"
                 ]
               },
               {
@@ -2823,7 +2745,7 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "Stream media to your device",
-                  "Carbon emissions estimate: 281 kg"
+                  "Carbon emissions estimate: 332 kg"
                 ],
                 "overnight": true
               }
@@ -2841,11 +2763,11 @@
               }
             ],
             "carbonEmissions": {
-              "this_flight": 605000,
-              "typical_for_this_route": 607000,
-              "difference_percent": 0
+              "this_flight": 689000,
+              "typical_for_this_route": 701000,
+              "difference_percent": -2
             },
-            "bookingToken": "WyJDalJJZFZabVltdEdkVEJRWHpoQlNWTTRNMmRDUnkwdExTMHRMWGxwWVc4eE1TMXVNa0ZCUVVGQlIzTldVMVZSUkhKR1IzVkJFaEZNVHpjNU5IeEZXVEUyTUh4RldUTTVOQm9MQ0l5OUFoQUNHZ05GVlZJNEhIQ3gxd0k9IixbWyJSSVgiLCIyMDI3LTA2LTA3IiwiV0FXIixudWxsLCJMTyIsIjc5NCJdLFsiV0FXIiwiMjAyNy0wNi0wNyIsIkFVSCIsbnVsbCwiRVkiLCIxNjAiXSxbIkFVSCIsIjIwMjctMDYtMDciLCJDTUIiLG51bGwsIkVZIiwiMzk0Il1dXQ=="
+            "bookingToken": "WyJDalJJZUVWMWQyUklSV0l4WWxWQlN6Y3hOa0ZDUnkwdExTMHRMUzB0ZVdsaWFIY3hORUZCUVVGQlIzTmxNSFZqUTJSb1ZFbEJFaEZNVHpjNU5IeEZXVEUyTUh4RldUTTVOQm9MQ09tOEFoQUNHZ05GVlZJNEhIRGExUUk9IixbWyJSSVgiLCIyMDI3LTA2LTA3IiwiV0FXIixudWxsLCJMTyIsIjc5NCJdLFsiV0FXIiwiMjAyNy0wNi0wNyIsIkFVSCIsbnVsbCwiRVkiLCIxNjAiXSxbIkFVSCIsIjIwMjctMDYtMDciLCJDTUIiLG51bGwsIkVZIiwiMzk0Il1dXQ=="
           }
         },
         {
@@ -2876,7 +2798,7 @@
                 "extensions": [
                   "Below average legroom (74 cm)",
                   "In-seat power outlet",
-                  "Carbon emissions estimate: 71 kg"
+                  "Carbon emissions estimate: 88 kg"
                 ]
               },
               {
@@ -2902,7 +2824,7 @@
                   "Wi-Fi for a fee",
                   "In-seat power & USB outlets",
                   "On-demand video",
-                  "Carbon emissions estimate: 247 kg"
+                  "Carbon emissions estimate: 268 kg"
                 ]
               },
               {
@@ -2928,7 +2850,7 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "Stream media to your device",
-                  "Carbon emissions estimate: 281 kg"
+                  "Carbon emissions estimate: 332 kg"
                 ],
                 "overnight": true
               }
@@ -2946,87 +2868,116 @@
               }
             ],
             "carbonEmissions": {
-              "this_flight": 600000,
-              "typical_for_this_route": 607000,
-              "difference_percent": -1
+              "this_flight": 689000,
+              "typical_for_this_route": 701000,
+              "difference_percent": -2
             },
-            "bookingToken": "WyJDalJJVmtsVmRYcHRUM1JUZUVWQlMycERUbEZDUnkwdExTMHRMUzB0Y0dwaVozWXhOVUZCUVVGQlIzTldVMVZaU2s1ZlZuRkJFaEZNVHpjNU5IeEZXVEUyTUh4RldUTTVOQm9MQ0l5OUFoQUNHZ05GVlZJNEhIQ3gxd0k9IixbWyJSSVgiLCIyMDI3LTA2LTE0IiwiV0FXIixudWxsLCJMTyIsIjc5NCJdLFsiV0FXIiwiMjAyNy0wNi0xNCIsIkFVSCIsbnVsbCwiRVkiLCIxNjAiXSxbIkFVSCIsIjIwMjctMDYtMTQiLCJDTUIiLG51bGwsIkVZIiwiMzk0Il1dXQ=="
+            "bookingToken": "WyJDalJJTUV4R09UUTJOM2RpWjBsQlUxSlNhMmRDUnkwdExTMHRMUzB0YjNsamEza3hPRUZCUVVGQlIzTmxNSFZuUTNWUFFtdEJFaEZNVHpjNU5IeEZXVEUyTUh4RldUTTVOQm9MQ09tOEFoQUNHZ05GVlZJNEhIRGExUUk9IixbWyJSSVgiLCIyMDI3LTA2LTE0IiwiV0FXIixudWxsLCJMTyIsIjc5NCJdLFsiV0FXIiwiMjAyNy0wNi0xNCIsIkFVSCIsbnVsbCwiRVkiLCIxNjAiXSxbIkFVSCIsIjIwMjctMDYtMTQiLCJDTUIiLG51bGwsIkVZIiwiMzk0Il1dXQ=="
           }
         },
         {
           "date": "2027-06-21",
           "cheapestFlight": {
-            "price": 513,
-            "totalDuration": 945,
-            "stops": 1,
+            "price": 406,
+            "totalDuration": 1120,
+            "stops": 2,
             "flights": [
               {
-                "airline": "Turkish Airlines",
-                "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
-                "flightNumber": "TK 1758",
+                "airline": "LOT",
+                "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/LO.png",
+                "flightNumber": "LO 794",
                 "departureAirport": {
                   "name": "Rīgas lidosta",
                   "id": "RIX",
-                  "time": "2027-06-21 10:55"
+                  "time": "2027-06-21 05:50"
                 },
                 "arrivalAirport": {
-                  "name": "Istanbul Airport",
-                  "id": "IST",
-                  "time": "2027-06-21 14:15"
+                  "name": "Varšavas Šopēna lidosta",
+                  "id": "WAW",
+                  "time": "2027-06-21 06:10"
                 },
-                "duration": 200,
-                "airplane": "Boeing 737MAX 8 Passenger",
+                "duration": 80,
+                "airplane": "Embraer 195 E2",
+                "travelClass": "Economy",
+                "legroom": "74 cm",
+                "extensions": [
+                  "Below average legroom (74 cm)",
+                  "In-seat power outlet",
+                  "Carbon emissions estimate: 88 kg"
+                ]
+              },
+              {
+                "airline": "Etihad",
+                "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/EY.png",
+                "flightNumber": "EY 160",
+                "departureAirport": {
+                  "name": "Varšavas Šopēna lidosta",
+                  "id": "WAW",
+                  "time": "2027-06-21 11:50"
+                },
+                "arrivalAirport": {
+                  "name": "Zayed International Airport",
+                  "id": "AUH",
+                  "time": "2027-06-21 19:25"
+                },
+                "duration": 335,
+                "airplane": "Boeing 787-10",
+                "travelClass": "Economy",
+                "legroom": "79 cm",
+                "extensions": [
+                  "Average legroom (79 cm)",
+                  "Wi-Fi for a fee",
+                  "In-seat power & USB outlets",
+                  "On-demand video",
+                  "Carbon emissions estimate: 268 kg"
+                ]
+              },
+              {
+                "airline": "Etihad",
+                "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/EY.png",
+                "flightNumber": "EY 394",
+                "departureAirport": {
+                  "name": "Zayed International Airport",
+                  "id": "AUH",
+                  "time": "2027-06-21 20:50"
+                },
+                "arrivalAirport": {
+                  "name": "Bandaranaikes starptautiskā lidosta",
+                  "id": "CMB",
+                  "time": "2027-06-22 03:00"
+                },
+                "duration": 280,
+                "airplane": "Airbus A321",
                 "travelClass": "Economy",
                 "legroom": "76 cm",
                 "extensions": [
                   "Average legroom (76 cm)",
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
-                  "On-demand video",
-                  "Carbon emissions estimate: 156 kg"
-                ]
-              },
-              {
-                "airline": "Turkish Airlines",
-                "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
-                "flightNumber": "TK 730",
-                "departureAirport": {
-                  "name": "Istanbul Airport",
-                  "id": "IST",
-                  "time": "2027-06-21 18:45"
-                },
-                "arrivalAirport": {
-                  "name": "Bandaranaikes starptautiskā lidosta",
-                  "id": "CMB",
-                  "time": "2027-06-22 05:10"
-                },
-                "duration": 475,
-                "airplane": "Boeing 787",
-                "travelClass": "Economy",
-                "legroom": "79 cm",
-                "extensions": [
-                  "Average legroom (79 cm)",
-                  "Wi-Fi for a fee",
-                  "In-seat USB outlet",
-                  "On-demand video",
-                  "Carbon emissions estimate: 353 kg"
+                  "Stream media to your device",
+                  "Carbon emissions estimate: 332 kg"
                 ],
                 "overnight": true
               }
             ],
             "layovers": [
               {
-                "name": "Istanbul Airport",
-                "id": "IST",
-                "duration": 270
+                "name": "Varšavas Šopēna lidosta",
+                "id": "WAW",
+                "duration": 340
+              },
+              {
+                "name": "Zayed International Airport",
+                "id": "AUH",
+                "duration": 85
               }
             ],
             "carbonEmissions": {
-              "this_flight": 510000,
-              "typical_for_this_route": 607000,
-              "difference_percent": -16
+              "this_flight": 689000,
+              "typical_for_this_route": 701000,
+              "difference_percent": -2
             },
-            "bookingToken": "WyJDalJJYVhoWWMzbEtXVU5JWDNkQlRWWm1aWGRDUnkwdExTMHRMUzB0TFhCcVltOXFNVUZCUVVGQlIzTldVMVZuVEVKSVkxRkJFZ3hVU3pFM05UaDhWRXMzTXpBYUN3aWdrQU1RQWhvRFJWVlNPQnh3dDdFRCIsW1siUklYIiwiMjAyNy0wNi0yMSIsIklTVCIsbnVsbCwiVEsiLCIxNzU4Il0sWyJJU1QiLCIyMDI3LTA2LTIxIiwiQ01CIixudWxsLCJUSyIsIjczMCJdXV0="
+            "bookingToken": "WyJDalJJTm5OR1oyZDRkRmh6WnpCQlVqWTBiV2RDUnkwdExTMHRMUzEyZDJoa01pMXVNVUZCUVVGQlIzTmxNSFZ6UmtSNVQzRkJFaEZNVHpjNU5IeEZXVEUyTUh4RldUTTVOQm9MQ09tOEFoQUNHZ05GVlZJNEhIRGExUUk9IixbWyJSSVgiLCIyMDI3LTA2LTIxIiwiV0FXIixudWxsLCJMTyIsIjc5NCJdLFsiV0FXIiwiMjAyNy0wNi0yMSIsIkFVSCIsbnVsbCwiRVkiLCIxNjAiXSxbIkFVSCIsIjIwMjctMDYtMjEiLCJDTUIiLG51bGwsIkVZIiwiMzk0Il1dXQ=="
           }
         },
         {
@@ -3059,7 +3010,7 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "On-demand video",
-                  "Carbon emissions estimate: 156 kg"
+                  "Carbon emissions estimate: 188 kg"
                 ]
               },
               {
@@ -3085,7 +3036,7 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "On-demand video",
-                  "Carbon emissions estimate: 353 kg"
+                  "Carbon emissions estimate: 408 kg"
                 ],
                 "overnight": true
               }
@@ -3098,11 +3049,11 @@
               }
             ],
             "carbonEmissions": {
-              "this_flight": 510000,
-              "typical_for_this_route": 607000,
-              "difference_percent": -16
+              "this_flight": 597000,
+              "typical_for_this_route": 701000,
+              "difference_percent": -15
             },
-            "bookingToken": "WyJDalJJY0VWYU5HdGFRakZZTjFsQlZrNDRTMEZDUnkwdExTMHRMUzB0TFc5NVkycGlOa0ZCUVVGQlIzTldVMVUwUkZKM2VtZEJFZ3hVU3pFM05UaDhWRXMzTXpBYUN3aWdrQU1RQWhvRFJWVlNPQnh3dDdFRCIsW1siUklYIiwiMjAyNy0wNi0yOCIsIklTVCIsbnVsbCwiVEsiLCIxNzU4Il0sWyJJU1QiLCIyMDI3LTA2LTI4IiwiQ01CIixudWxsLCJUSyIsIjczMCJdXV0="
+            "bookingToken": "WyJDalJJZWxGaFltZGxOVzFoU0ZGQlMzVmZTMEZDUnkwdExTMHRMUzB0TFhsc2Ftd3hPRUZCUVVGQlIzTmxNSFV3U2xCS1JXRkJFZ3hVU3pFM05UaDhWRXMzTXpBYUN3aWdrQU1RQWhvRFJWVlNPQnh3Mks4RCIsW1siUklYIiwiMjAyNy0wNi0yOCIsIklTVCIsbnVsbCwiVEsiLCIxNzU4Il0sWyJJU1QiLCIyMDI3LTA2LTI4IiwiQ01CIixudWxsLCJUSyIsIjczMCJdXV0="
           }
         }
       ]
@@ -3143,7 +3094,7 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "On-demand video",
-                  "Carbon emissions estimate: 153 kg"
+                  "Carbon emissions estimate: 184 kg"
                 ]
               },
               {
@@ -3169,7 +3120,7 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "On-demand video",
-                  "Carbon emissions estimate: 346 kg"
+                  "Carbon emissions estimate: 400 kg"
                 ],
                 "overnight": true
               }
@@ -3182,11 +3133,11 @@
               }
             ],
             "carbonEmissions": {
-              "this_flight": 500000,
-              "typical_for_this_route": 607000,
-              "difference_percent": -18
+              "this_flight": 585000,
+              "typical_for_this_route": 701000,
+              "difference_percent": -17
             },
-            "bookingToken": "WyJDalJJV0Zoa1IzTjJiM2hpTlRCQlMxbEVNWGRDUnkwdExTMHRMUzB0TFMxMmRHTnZNMEZCUVVGQlIzTldVMVpaUlhKdFppMUJFZ3hVU3pFM05UaDhWRXMzTXpBYUN3aWdrQU1RQWhvRFJWVlNPQnh3dDdFRCIsW1siUklYIiwiMjAyNy0wNy0wNSIsIklTVCIsbnVsbCwiVEsiLCIxNzU4Il0sWyJJU1QiLCIyMDI3LTA3LTA1IiwiQ01CIixudWxsLCJUSyIsIjczMCJdXV0="
+            "bookingToken": "WyJDalJJTVhCVlZWZzRSR2s0WjFWQldFaEtRMEZDUnkwdExTMHRMUzB0ZG5kaVkyd3lNVUZCUVVGQlIzTmxNSFpCUTFGTlZsTkJFZ3hVU3pFM05UaDhWRXMzTXpBYUN3aWdrQU1RQWhvRFJWVlNPQnh3Mks4RCIsW1siUklYIiwiMjAyNy0wNy0wNSIsIklTVCIsbnVsbCwiVEsiLCIxNzU4Il0sWyJJU1QiLCIyMDI3LTA3LTA1IiwiQ01CIixudWxsLCJUSyIsIjczMCJdXV0="
           }
         },
         {
@@ -3219,7 +3170,7 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "On-demand video",
-                  "Carbon emissions estimate: 153 kg"
+                  "Carbon emissions estimate: 184 kg"
                 ]
               },
               {
@@ -3245,7 +3196,7 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "On-demand video",
-                  "Carbon emissions estimate: 346 kg"
+                  "Carbon emissions estimate: 400 kg"
                 ],
                 "overnight": true
               }
@@ -3258,11 +3209,11 @@
               }
             ],
             "carbonEmissions": {
-              "this_flight": 500000,
-              "typical_for_this_route": 607000,
-              "difference_percent": -18
+              "this_flight": 585000,
+              "typical_for_this_route": 701000,
+              "difference_percent": -17
             },
-            "bookingToken": "WyJDalJJUjNoNGJIcDFOSEpHU2xsQlVFZDFlVkZDUnkwdExTMHRMUzB0TFMxdmVYTmpPVUZCUVVGQlIzTldVMVozVFhrMlEwMUJFZ3hVU3pFM05UaDhWRXMzTXpBYUN3aWdrQU1RQWhvRFJWVlNPQnh3dDdFRCIsW1siUklYIiwiMjAyNy0wNy0xMiIsIklTVCIsbnVsbCwiVEsiLCIxNzU4Il0sWyJJU1QiLCIyMDI3LTA3LTEyIiwiQ01CIixudWxsLCJUSyIsIjczMCJdXV0="
+            "bookingToken": "WyJDalJJZHpKVE1tNXlkWEZSVDNOQlRGRXlhMEZDUnkwdExTMHRMUzB0TFhCcVlYUXhOa0ZCUVVGQlIzTmxNSFpqVG1GQlNFRkJFZ3hVU3pFM05UaDhWRXMzTXpBYUN3aWdrQU1RQWhvRFJWVlNPQnh3Mks4RCIsW1siUklYIiwiMjAyNy0wNy0xMiIsIklTVCIsbnVsbCwiVEsiLCIxNzU4Il0sWyJJU1QiLCIyMDI3LTA3LTEyIiwiQ01CIixudWxsLCJUSyIsIjczMCJdXV0="
           }
         },
         {
@@ -3295,7 +3246,7 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "On-demand video",
-                  "Carbon emissions estimate: 153 kg"
+                  "Carbon emissions estimate: 184 kg"
                 ]
               },
               {
@@ -3321,7 +3272,7 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "On-demand video",
-                  "Carbon emissions estimate: 346 kg"
+                  "Carbon emissions estimate: 400 kg"
                 ],
                 "overnight": true
               }
@@ -3334,11 +3285,11 @@
               }
             ],
             "carbonEmissions": {
-              "this_flight": 500000,
-              "typical_for_this_route": 607000,
-              "difference_percent": -18
+              "this_flight": 585000,
+              "typical_for_this_route": 701000,
+              "difference_percent": -17
             },
-            "bookingToken": "WyJDalJJVXpnMFgybGpNMGRZWm10QlRVNXlTbWRDUnkwdExTMHRMUzB0TFMxd2FtWm1ORUZCUVVGQlIzTldVMWRGVDNSelptMUJFZzVVU3pFM05UaDhWRXMzTXpBak1Sb0xDS0NRQXhBQ0dnTkZWVkk0SEhDM3NRTT0iLFtbIlJJWCIsIjIwMjctMDctMTkiLCJJU1QiLG51bGwsIlRLIiwiMTc1OCJdLFsiSVNUIiwiMjAyNy0wNy0xOSIsIkNNQiIsbnVsbCwiVEsiLCI3MzAiXV1d"
+            "bookingToken": "WyJDalJJTVhCVlZWZzRSR2s0WjFWQldFaE9iMUZDUnkwdExTMHRMUzB0ZG5kaVkyd3lNVUZCUVVGQlIzTmxNSFk0UlVwYVpWVkJFZ3hVU3pFM05UaDhWRXMzTXpBYUN3aWdrQU1RQWhvRFJWVlNPQnh3Mks4RCIsW1siUklYIiwiMjAyNy0wNy0xOSIsIklTVCIsbnVsbCwiVEsiLCIxNzU4Il0sWyJJU1QiLCIyMDI3LTA3LTE5IiwiQ01CIixudWxsLCJUSyIsIjczMCJdXV0="
           }
         },
         {
@@ -3371,7 +3322,7 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "On-demand video",
-                  "Carbon emissions estimate: 153 kg"
+                  "Carbon emissions estimate: 184 kg"
                 ]
               },
               {
@@ -3397,7 +3348,7 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "On-demand video",
-                  "Carbon emissions estimate: 346 kg"
+                  "Carbon emissions estimate: 400 kg"
                 ],
                 "overnight": true
               }
@@ -3410,11 +3361,11 @@
               }
             ],
             "carbonEmissions": {
-              "this_flight": 500000,
-              "typical_for_this_route": 607000,
-              "difference_percent": -18
+              "this_flight": 585000,
+              "typical_for_this_route": 701000,
+              "difference_percent": -17
             },
-            "bookingToken": "WyJDalJJY1ZGaFlWWjNRMlZHVWtWQlNtbElRM2RDUnkwdExTMHRMUzB0TFhaMGFtSXhOa0ZCUVVGQlIzTldVMWRaUzIxd1UyVkJFZ3hVU3pFM05UaDhWRXMzTXpBYUN3aWdrQU1RQWhvRFJWVlNPQnh3dDdFRCIsW1siUklYIiwiMjAyNy0wNy0yNiIsIklTVCIsbnVsbCwiVEsiLCIxNzU4Il0sWyJJU1QiLCIyMDI3LTA3LTI2IiwiQ01CIixudWxsLCJUSyIsIjczMCJdXV0="
+            "bookingToken": "WyJDalJJZWxGaFltZGxOVzFoU0ZGQlMzWkVWbEZDUnkwdExTMHRMUzB0TFhsc2Ftd3hPRUZCUVVGQlIzTmxNSGRSUjNGa1pGRkJFZ3hVU3pFM05UaDhWRXMzTXpBYUN3aWdrQU1RQWhvRFJWVlNPQnh3Mks4RCIsW1siUklYIiwiMjAyNy0wNy0yNiIsIklTVCIsbnVsbCwiVEsiLCIxNzU4Il0sWyJJU1QiLCIyMDI3LTA3LTI2IiwiQ01CIixudWxsLCJUSyIsIjczMCJdXV0="
           }
         }
       ]
@@ -3455,7 +3406,7 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "On-demand video",
-                  "Carbon emissions estimate: 152 kg"
+                  "Carbon emissions estimate: 183 kg"
                 ]
               },
               {
@@ -3481,7 +3432,7 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "On-demand video",
-                  "Carbon emissions estimate: 344 kg"
+                  "Carbon emissions estimate: 398 kg"
                 ],
                 "overnight": true
               }
@@ -3494,11 +3445,11 @@
               }
             ],
             "carbonEmissions": {
-              "this_flight": 498000,
-              "typical_for_this_route": 607000,
-              "difference_percent": -18
+              "this_flight": 582000,
+              "typical_for_this_route": 701000,
+              "difference_percent": -17
             },
-            "bookingToken": "WyJDalJJT0ZVNVkwUnZlVmwzY0UxQlRWaEZXWGRDUnkwdExTMHRMUzB0TFhaMGVHVXhNMEZCUVVGQlIzTldVMWR2UzBSalVFdEJFZ3hVU3pFM05UaDhWRXMzTXpBYUN3aWdrQU1RQWhvRFJWVlNPQnh3dDdFRCIsW1siUklYIiwiMjAyNy0wOC0wMiIsIklTVCIsbnVsbCwiVEsiLCIxNzU4Il0sWyJJU1QiLCIyMDI3LTA4LTAyIiwiQ01CIixudWxsLCJUSyIsIjczMCJdXV0="
+            "bookingToken": "WyJDalJJY2tKTmNuZGxSa2cxVEhkQlZVdDBTRkZDUnkwdExTMHRMUzB0TFMwdGIydDFPVUZCUVVGQlIzTmxNSGN3UTJreFVUaEJFZ3hVU3pFM05UaDhWRXMzTXpBYUN3aWdrQU1RQWhvRFJWVlNPQnh3Mks4RCIsW1siUklYIiwiMjAyNy0wOC0wMiIsIklTVCIsbnVsbCwiVEsiLCIxNzU4Il0sWyJJU1QiLCIyMDI3LTA4LTAyIiwiQ01CIixudWxsLCJUSyIsIjczMCJdXV0="
           }
         },
         {
@@ -3531,7 +3482,7 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "On-demand video",
-                  "Carbon emissions estimate: 144 kg"
+                  "Carbon emissions estimate: 173 kg"
                 ]
               },
               {
@@ -3557,7 +3508,7 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "On-demand video",
-                  "Carbon emissions estimate: 344 kg"
+                  "Carbon emissions estimate: 398 kg"
                 ],
                 "overnight": true
               }
@@ -3570,11 +3521,11 @@
               }
             ],
             "carbonEmissions": {
-              "this_flight": 489000,
-              "typical_for_this_route": 607000,
-              "difference_percent": -19
+              "this_flight": 572000,
+              "typical_for_this_route": 701000,
+              "difference_percent": -18
             },
-            "bookingToken": "WyJDalJJVmtKNVZUTlFiRWwyZGsxQlRsOVBjRkZDUnkwdExTMHRMWFozYkcweU1TMXVNVUZCUVVGQlIzTldVMWMwUTIxeFNUQkJFZ3hVU3pFM05UaDhWRXMzTXpBYUN3aWdrQU1RQWhvRFJWVlNPQnh3dDdFRCIsW1siUklYIiwiMjAyNy0wOC0wOSIsIklTVCIsbnVsbCwiVEsiLCIxNzU4Il0sWyJJU1QiLCIyMDI3LTA4LTA5IiwiQ01CIixudWxsLCJUSyIsIjczMCJdXV0="
+            "bookingToken": "WyJDalJJV0RaaU9YRkdkWFJMVFVsQlVqVmFiV2RDUnkwdExTMHRMUzB0TFhaMFpXWXhOVUZCUVVGQlIzTmxNSGhOUjA1bWF6QkJFZ3hVU3pFM05UaDhWRXMzTXpBYUN3aWdrQU1RQWhvRFJWVlNPQnh3Mks4RCIsW1siUklYIiwiMjAyNy0wOC0wOSIsIklTVCIsbnVsbCwiVEsiLCIxNzU4Il0sWyJJU1QiLCIyMDI3LTA4LTA5IiwiQ01CIixudWxsLCJUSyIsIjczMCJdXV0="
           }
         },
         {
@@ -3607,7 +3558,7 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "On-demand video",
-                  "Carbon emissions estimate: 144 kg"
+                  "Carbon emissions estimate: 173 kg"
                 ]
               },
               {
@@ -3633,7 +3584,7 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "On-demand video",
-                  "Carbon emissions estimate: 344 kg"
+                  "Carbon emissions estimate: 398 kg"
                 ],
                 "overnight": true
               }
@@ -3646,11 +3597,11 @@
               }
             ],
             "carbonEmissions": {
-              "this_flight": 489000,
-              "typical_for_this_route": 607000,
-              "difference_percent": -19
+              "this_flight": 572000,
+              "typical_for_this_route": 701000,
+              "difference_percent": -18
             },
-            "bookingToken": "WyJDalJJZUdWSVdETkpXREY2TmpSQlRFcE5jSGRDUnkwdExTMHRMUzB0TFc5NWVtSXhOMEZCUVVGQlIzTldVMWhCUlVkVGFqSkJFZ3hVU3pFM05UaDhWRXMzTXpBYUN3aWdrQU1RQWhvRFJWVlNPQnh3dDdFRCIsW1siUklYIiwiMjAyNy0wOC0xNiIsIklTVCIsbnVsbCwiVEsiLCIxNzU4Il0sWyJJU1QiLCIyMDI3LTA4LTE2IiwiQ01CIixudWxsLCJUSyIsIjczMCJdXV0="
+            "bookingToken": "WyJDalJJTVhCVlZWZzRSR2s0WjFWQldFaFZZWGRDUnkwdExTMHRMUzB0ZG5kaVkyd3lNVUZCUVVGQlIzTmxNSGhSVDJSVWNXMUJFZ3hVU3pFM05UaDhWRXMzTXpBYUN3aWdrQU1RQWhvRFJWVlNPQnh3Mks4RCIsW1siUklYIiwiMjAyNy0wOC0xNiIsIklTVCIsbnVsbCwiVEsiLCIxNzU4Il0sWyJJU1QiLCIyMDI3LTA4LTE2IiwiQ01CIixudWxsLCJUSyIsIjczMCJdXV0="
           }
         },
         {
@@ -3683,7 +3634,7 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "On-demand video",
-                  "Carbon emissions estimate: 144 kg"
+                  "Carbon emissions estimate: 173 kg"
                 ]
               },
               {
@@ -3709,7 +3660,7 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "On-demand video",
-                  "Carbon emissions estimate: 344 kg"
+                  "Carbon emissions estimate: 398 kg"
                 ],
                 "overnight": true
               }
@@ -3722,11 +3673,11 @@
               }
             ],
             "carbonEmissions": {
-              "this_flight": 489000,
-              "typical_for_this_route": 607000,
-              "difference_percent": -19
+              "this_flight": 572000,
+              "typical_for_this_route": 701000,
+              "difference_percent": -18
             },
-            "bookingToken": "WyJDalJJWDIxVWJUbE5Rak16WVRoQlJXOTBiVUZDUnkwdExTMHRMUzB0TFMxMmRIVnBNMEZCUVVGQlIzTldVMWhSVFdSYVFsTkJFZ3hVU3pFM05UaDhWRXMzTXpBYUN3aWdrQU1RQWhvRFJWVlNPQnh3dDdFRCIsW1siUklYIiwiMjAyNy0wOC0yMyIsIklTVCIsbnVsbCwiVEsiLCIxNzU4Il0sWyJJU1QiLCIyMDI3LTA4LTIzIiwiQ01CIixudWxsLCJUSyIsIjczMCJdXV0="
+            "bookingToken": "WyJDalJJU2paWldHcHZZVXRRV0VsQlVqaHFjRUZDUnkwdExTMHRMUzB0TFhaMGJtRXhNVUZCUVVGQlIzTmxNSGc0UW5KdVNsZEJFZ3hVU3pFM05UaDhWRXMzTXpBYUN3aWdrQU1RQWhvRFJWVlNPQnh3Mks4RCIsW1siUklYIiwiMjAyNy0wOC0yMyIsIklTVCIsbnVsbCwiVEsiLCIxNzU4Il0sWyJJU1QiLCIyMDI3LTA4LTIzIiwiQ01CIixudWxsLCJUSyIsIjczMCJdXV0="
           }
         },
         {
@@ -3759,7 +3710,7 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "On-demand video",
-                  "Carbon emissions estimate: 144 kg"
+                  "Carbon emissions estimate: 173 kg"
                 ]
               },
               {
@@ -3785,7 +3736,7 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "On-demand video",
-                  "Carbon emissions estimate: 344 kg"
+                  "Carbon emissions estimate: 398 kg"
                 ],
                 "overnight": true
               }
@@ -3798,11 +3749,11 @@
               }
             ],
             "carbonEmissions": {
-              "this_flight": 489000,
-              "typical_for_this_route": 607000,
-              "difference_percent": -19
+              "this_flight": 572000,
+              "typical_for_this_route": 701000,
+              "difference_percent": -18
             },
-            "bookingToken": "WyJDalJJVm5keGFVbERVa3BQU0RoQlRtZGpkR2RDUnkwdExTMHRMUzB0Y0dwaWIyc3hPRUZCUVVGQlIzTldVMWgzVGxWeFpuVkJFZ3hVU3pFM05UaDhWRXMzTXpBYUN3aWdrQU1RQWhvRFJWVlNPQnh3dDdFRCIsW1siUklYIiwiMjAyNy0wOC0zMCIsIklTVCIsbnVsbCwiVEsiLCIxNzU4Il0sWyJJU1QiLCIyMDI3LTA4LTMwIiwiQ01CIixudWxsLCJUSyIsIjczMCJdXV0="
+            "bookingToken": "WyJDalJJVDBaRFJYRnRNVzExTkhkQlRpMDJVRUZDUnkwdExTMHRMUzB0Y0daaVkzQXlNRUZCUVVGQlIzTmxNSGxSUkZFMWIxRkJFZ3hVU3pFM05UaDhWRXMzTXpBYUN3aWdrQU1RQWhvRFJWVlNPQnh3Mks4RCIsW1siUklYIiwiMjAyNy0wOC0zMCIsIklTVCIsbnVsbCwiVEsiLCIxNzU4Il0sWyJJU1QiLCIyMDI3LTA4LTMwIiwiQ01CIixudWxsLCJUSyIsIjczMCJdXV0="
           }
         }
       ]
@@ -3843,7 +3794,7 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "On-demand video",
-                  "Carbon emissions estimate: 144 kg"
+                  "Carbon emissions estimate: 174 kg"
                 ]
               },
               {
@@ -3869,7 +3820,7 @@
                   "Wi-Fi for a fee",
                   "In-seat USB outlet",
                   "On-demand video",
-                  "Carbon emissions estimate: 346 kg"
+                  "Carbon emissions estimate: 400 kg"
                 ],
                 "overnight": true
               }
@@ -3882,11 +3833,87 @@
               }
             ],
             "carbonEmissions": {
-              "this_flight": 492000,
-              "typical_for_this_route": 607000,
-              "difference_percent": -19
+              "this_flight": 575000,
+              "typical_for_this_route": 701000,
+              "difference_percent": -18
             },
-            "bookingToken": "WyJDalJJYmpsS2JIRlhPRTl0TjAxQlRVdHVjbEZDUnkwdExTMHRMUzB0TFMxdmEyTXlOa0ZCUVVGQlIzTldVMWxOVDJ4MU5sVkJFZ3hVU3pFM05UaDhWRXMzTXpBYUN3aWdrQU1RQWhvRFJWVlNPQnh3dDdFRCIsW1siUklYIiwiMjAyNy0wOS0wNiIsIklTVCIsbnVsbCwiVEsiLCIxNzU4Il0sWyJJU1QiLCIyMDI3LTA5LTA2IiwiQ01CIixudWxsLCJUSyIsIjczMCJdXV0="
+            "bookingToken": "WyJDalJJYkdaWlpuTklWV0pOYUVGQlZIZE5ka0ZDUnkwdExTMHRMVzk1WjJFeE9TMXVNVUZCUVVGQlIzTmxNSGx2UkZReExUaEJFZ3hVU3pFM05UaDhWRXMzTXpBYUN3aWdrQU1RQWhvRFJWVlNPQnh3Mks4RCIsW1siUklYIiwiMjAyNy0wOS0wNiIsIklTVCIsbnVsbCwiVEsiLCIxNzU4Il0sWyJJU1QiLCIyMDI3LTA5LTA2IiwiQ01CIixudWxsLCJUSyIsIjczMCJdXV0="
+          }
+        },
+        {
+          "date": "2027-09-13",
+          "cheapestFlight": {
+            "price": 513,
+            "totalDuration": 945,
+            "stops": 1,
+            "flights": [
+              {
+                "airline": "Turkish Airlines",
+                "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
+                "flightNumber": "TK 1758",
+                "departureAirport": {
+                  "name": "Rīgas lidosta",
+                  "id": "RIX",
+                  "time": "2027-09-13 10:55"
+                },
+                "arrivalAirport": {
+                  "name": "Istanbul Airport",
+                  "id": "IST",
+                  "time": "2027-09-13 14:15"
+                },
+                "duration": 200,
+                "airplane": "Boeing 737MAX 9 Passenger",
+                "travelClass": "Economy",
+                "legroom": "76 cm",
+                "extensions": [
+                  "Average legroom (76 cm)",
+                  "Wi-Fi for a fee",
+                  "In-seat USB outlet",
+                  "On-demand video",
+                  "Carbon emissions estimate: 174 kg"
+                ]
+              },
+              {
+                "airline": "Turkish Airlines",
+                "airlineLogo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
+                "flightNumber": "TK 730",
+                "departureAirport": {
+                  "name": "Istanbul Airport",
+                  "id": "IST",
+                  "time": "2027-09-13 18:45"
+                },
+                "arrivalAirport": {
+                  "name": "Bandaranaikes starptautiskā lidosta",
+                  "id": "CMB",
+                  "time": "2027-09-14 05:10"
+                },
+                "duration": 475,
+                "airplane": "Boeing 787",
+                "travelClass": "Economy",
+                "legroom": "79 cm",
+                "extensions": [
+                  "Average legroom (79 cm)",
+                  "Wi-Fi for a fee",
+                  "In-seat USB outlet",
+                  "On-demand video",
+                  "Carbon emissions estimate: 400 kg"
+                ],
+                "overnight": true
+              }
+            ],
+            "layovers": [
+              {
+                "name": "Istanbul Airport",
+                "id": "IST",
+                "duration": 270
+              }
+            ],
+            "carbonEmissions": {
+              "this_flight": 575000,
+              "typical_for_this_route": 701000,
+              "difference_percent": -18
+            },
+            "bookingToken": "WyJDalJJYkdaWlpuTklWV0pOYUVGQlZIZE9ObWRDUnkwdExTMHRMVzk1WjJFeE9TMXVNVUZCUVVGQlIzTmxNSGswUnpWMVFsRkJFZ3hVU3pFM05UaDhWRXMzTXpBYUN3aWdrQU1RQWhvRFJWVlNPQnh3Mks4RCIsW1siUklYIiwiMjAyNy0wOS0xMyIsIklTVCIsbnVsbCwiVEsiLCIxNzU4Il0sWyJJU1QiLCIyMDI3LTA5LTEzIiwiQ01CIixudWxsLCJUSyIsIjczMCJdXV0="
           }
         }
       ]
